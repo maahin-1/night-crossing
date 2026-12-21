@@ -1,0 +1,101 @@
+condition,seed,passengers,seats,deadline,scenario,safe,safe_rate,final_tick
+Baseline,42,10,5,40,baseline_abstract,5,0.5,40
+Fewer seats,42,10,3,40,baseline_abstract,3,0.3,40
+More passengers,42,14,5,40,baseline_abstract,5,0.35714285714285715,40
+Shorter deadline,42,10,5,25,baseline_abstract,5,0.5,25
+Delayed boarding,42,10,5,40,delayed_boarding,5,0.5,40
+Baseline,43,10,5,40,baseline_abstract,5,0.5,40
+Fewer seats,43,10,3,40,baseline_abstract,3,0.3,40
+More passengers,43,14,5,40,baseline_abstract,5,0.35714285714285715,40
+Shorter deadline,43,10,5,25,baseline_abstract,5,0.5,25
+Delayed boarding,43,10,5,40,delayed_boarding,5,0.5,40
+Baseline,44,10,5,40,baseline_abstract,5,0.5,40
+Fewer seats,44,10,3,40,baseline_abstract,3,0.3,40
+More passengers,44,14,5,40,baseline_abstract,5,0.35714285714285715,40
+Shorter deadline,44,10,5,25,baseline_abstract,5,0.5,25
+Delayed boarding,44,10,5,40,delayed_boarding,5,0.5,40
+Baseline,45,10,5,40,baseline_abstract,5,0.5,40
+Fewer seats,45,10,3,40,baseline_abstract,3,0.3,40
+More passengers,45,14,5,40,baseline_abstract,5,0.35714285714285715,40
+Shorter deadline,45,10,5,25,baseline_abstract,5,0.5,25
+Delayed boarding,45,10,5,40,delayed_boarding,5,0.5,40
+Baseline,46,10,5,40,baseline_abstract,5,0.5,40
+Fewer seats,46,10,3,40,baseline_abstract,3,0.3,40
+More passengers,46,14,5,40,baseline_abstract,5,0.35714285714285715,40
+Shorter deadline,46,10,5,25,baseline_abstract,5,0.5,25
+Delayed boarding,46,10,5,40,delayed_boarding,5,0.5,40
+Baseline,47,10,5,40,baseline_abstract,5,0.5,40
+Fewer seats,47,10,3,40,baseline_abstract,3,0.3,40
+More passengers,47,14,5,40,baseline_abstract,5,0.35714285714285715,40
+Shorter deadline,47,10,5,25,baseline_abstract,5,0.5,25
+Delayed boarding,47,10,5,40,delayed_boarding,5,0.5,40
+Baseline,48,10,5,40,baseline_abstract,5,0.5,40
+Fewer seats,48,10,3,40,baseline_abstract,3,0.3,40
+More passengers,48,14,5,40,baseline_abstract,5,0.35714285714285715,40
+Shorter deadline,48,10,5,25,baseline_abstract,5,0.5,25
+Delayed boarding,48,10,5,40,delayed_boarding,5,0.5,40
+Baseline,49,10,5,40,baseline_abstract,5,0.5,40
+Fewer seats,49,10,3,40,baseline_abstract,3,0.3,40
+More passengers,49,14,5,40,baseline_abstract,5,0.35714285714285715,40
+Shorter deadline,49,10,5,25,baseline_abstract,5,0.5,25
+Delayed boarding,49,10,5,40,delayed_boarding,5,0.5,40
+Baseline,50,10,5,40,baseline_abstract,5,0.5,40
+Fewer seats,50,10,3,40,baseline_abstract,3,0.3,40
+More passengers,50,14,5,40,baseline_abstract,5,0.35714285714285715,40
+Shorter deadline,50,10,5,25,baseline_abstract,5,0.5,25
+Delayed boarding,50,10,5,40,delayed_boarding,5,0.5,40
+Baseline,51,10,5,40,baseline_abstract,5,0.5,40
+Fewer seats,51,10,3,40,baseline_abstract,3,0.3,40
+More passengers,51,14,5,40,baseline_abstract,5,0.35714285714285715,40
+Shorter deadline,51,10,5,25,baseline_abstract,5,0.5,25
+Delayed boarding,51,10,5,40,delayed_boarding,5,0.5,40
+Baseline,52,10,5,40,baseline_abstract,5,0.5,40
+Fewer seats,52,10,3,40,baseline_abstract,3,0.3,40
+More passengers,52,14,5,40,baseline_abstract,5,0.35714285714285715,40
+Shorter deadline,52,10,5,25,baseline_abstract,5,0.5,25
+Delayed boarding,52,10,5,40,delayed_boarding,5,0.5,40
+Baseline,53,10,5,40,baseline_abstract,5,0.5,40
+Fewer seats,53,10,3,40,baseline_abstract,3,0.3,40
+More passengers,53,14,5,40,baseline_abstract,5,0.35714285714285715,40
+Shorter deadline,53,10,5,25,baseline_abstract,5,0.5,25
+Delayed boarding,53,10,5,40,delayed_boarding,5,0.5,40
+Baseline,54,10,5,40,baseline_abstract,5,0.5,40
+Fewer seats,54,10,3,40,baseline_abstract,3,0.3,40
+More passengers,54,14,5,40,baseline_abstract,5,0.35714285714285715,40
+Shorter deadline,54,10,5,25,baseline_abstract,5,0.5,25
+Delayed boarding,54,10,5,40,delayed_boarding,5,0.5,40
+Baseline,55,10,5,40,baseline_abstract,5,0.5,40
+Fewer seats,55,10,3,40,baseline_abstract,3,0.3,40
+More passengers,55,14,5,40,baseline_abstract,5,0.35714285714285715,40
+Shorter deadline,55,10,5,25,baseline_abstract,5,0.5,25
+Delayed boarding,55,10,5,40,delayed_boarding,5,0.5,40
+Baseline,56,10,5,40,baseline_abstract,5,0.5,40
+Fewer seats,56,10,3,40,baseline_abstract,3,0.3,40
+More passengers,56,14,5,40,baseline_abstract,5,0.35714285714285715,40
+Shorter deadline,56,10,5,25,baseline_abstract,5,0.5,25
+Delayed boarding,56,10,5,40,delayed_boarding,5,0.5,40
+Baseline,57,10,5,40,baseline_abstract,5,0.5,40
+Fewer seats,57,10,3,40,baseline_abstract,3,0.3,40
+More passengers,57,14,5,40,baseline_abstract,5,0.35714285714285715,40
+Shorter deadline,57,10,5,25,baseline_abstract,5,0.5,25
+Delayed boarding,57,10,5,40,delayed_boarding,5,0.5,40
+Baseline,58,10,5,40,baseline_abstract,5,0.5,40
+Fewer seats,58,10,3,40,baseline_abstract,3,0.3,40
+More passengers,58,14,5,40,baseline_abstract,5,0.35714285714285715,40
+Shorter deadline,58,10,5,25,baseline_abstract,5,0.5,25
+Delayed boarding,58,10,5,40,delayed_boarding,5,0.5,40
+Baseline,59,10,5,40,baseline_abstract,5,0.5,40
+Fewer seats,59,10,3,40,baseline_abstract,3,0.3,40
+More passengers,59,14,5,40,baseline_abstract,5,0.35714285714285715,40
+Shorter deadline,59,10,5,25,baseline_abstract,5,0.5,25
+Delayed boarding,59,10,5,40,delayed_boarding,5,0.5,40
+Baseline,60,10,5,40,baseline_abstract,5,0.5,40
+Fewer seats,60,10,3,40,baseline_abstract,3,0.3,40
+More passengers,60,14,5,40,baseline_abstract,5,0.35714285714285715,40
+Shorter deadline,60,10,5,25,baseline_abstract,5,0.5,25
+Delayed boarding,60,10,5,40,delayed_boarding,5,0.5,40
+Baseline,61,10,5,40,baseline_abstract,5,0.5,40
+Fewer seats,61,10,3,40,baseline_abstract,3,0.3,40
+More passengers,61,14,5,40,baseline_abstract,5,0.35714285714285715,40
+Shorter deadline,61,10,5,25,baseline_abstract,5,0.5,25
+Delayed boarding,61,10,5,40,delayed_boarding,5,0.5,40

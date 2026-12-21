@@ -1,0 +1,1081 @@
+condition,seed,agent_id,personality,safe,outcome,boarded_tick,peak_stress,forced_wait,move,follow,reunite,help,wait,board,confront
+Baseline,42,g_00,family_protector,0,horizon,,0.8451,12,11,2,7,5,15,0,0
+Baseline,42,g_01,opportunistic_rule_breaker,0,horizon,,0.9066,18,9,1,3,1,21,0,5
+Baseline,42,g_02,self_preserver,0,horizon,,0.8334,6,21,7,0,4,7,1,0
+Baseline,42,g_03,hesitant_responder,1,boarded,15,0.4256,6,4,1,0,2,7,1,0
+Baseline,42,g_04,ruthless_self_preserver,1,boarded,7,0.2,1,0,2,0,0,2,1,2
+Baseline,42,g_05,authority_follower,1,boarded,16,0.2275,7,1,5,0,2,7,1,0
+Baseline,42,g_06,threat_reactive_aggressor,1,boarded,8,0.2,0,5,0,0,2,0,1,0
+Baseline,42,g_07,cooperative_leader,0,horizon,,0.7399,21,12,5,0,1,22,0,0
+Baseline,42,g_08,balanced_responder,0,horizon,,0.8371,2,8,15,0,6,11,0,0
+Baseline,42,g_09,crowd_follower,1,boarded,10,0.3027,2,2,1,0,1,5,1,0
+Fewer seats,42,g_00,family_protector,0,horizon,,0.8841,11,7,5,8,5,15,0,0
+Fewer seats,42,g_01,opportunistic_rule_breaker,0,horizon,,0.8965,18,9,2,1,2,22,0,4
+Fewer seats,42,g_02,self_preserver,0,horizon,,0.8392,6,23,6,0,4,7,0,0
+Fewer seats,42,g_03,hesitant_responder,0,horizon,,1.0,17,6,9,0,4,21,0,0
+Fewer seats,42,g_04,ruthless_self_preserver,1,boarded,7,0.2,1,0,2,0,0,2,1,2
+Fewer seats,42,g_05,authority_follower,0,horizon,,0.9822,17,2,12,0,4,22,0,0
+Fewer seats,42,g_06,threat_reactive_aggressor,1,boarded,8,0.2,0,5,0,0,2,0,1,0
+Fewer seats,42,g_07,cooperative_leader,0,horizon,,0.7461,20,12,6,0,1,21,0,0
+Fewer seats,42,g_08,balanced_responder,0,horizon,,0.85,6,7,15,0,3,15,0,0
+Fewer seats,42,g_09,crowd_follower,1,boarded,10,0.3027,2,2,1,0,1,5,1,0
+More passengers,42,g_00,family_protector,0,horizon,,0.8314,12,10,4,7,4,15,0,0
+More passengers,42,g_01,opportunistic_rule_breaker,0,horizon,,0.9063,16,10,1,2,2,20,0,5
+More passengers,42,g_02,self_preserver,0,horizon,,0.8347,4,25,4,0,6,5,0,0
+More passengers,42,g_03,hesitant_responder,0,horizon,,1.0,17,8,7,0,4,21,0,0
+More passengers,42,g_04,ruthless_self_preserver,1,boarded,7,0.2,1,0,2,0,0,2,1,2
+More passengers,42,g_05,authority_follower,0,horizon,,0.9927,16,1,14,0,3,22,0,0
+More passengers,42,g_06,threat_reactive_aggressor,1,boarded,8,0.2,0,5,0,0,2,0,1,0
+More passengers,42,g_07,cooperative_leader,0,horizon,,0.7399,20,11,7,0,1,21,0,0
+More passengers,42,g_08,balanced_responder,0,horizon,,0.8306,2,8,18,0,5,9,0,0
+More passengers,42,g_09,crowd_follower,1,boarded,9,0.3027,2,2,2,0,1,3,1,0
+More passengers,42,g_10,family_protector,0,confrontation_escalation,,0.2,0,1,0,0,0,0,0,0
+More passengers,42,g_11,opportunistic_rule_breaker,1,boarded,8,0.2,0,4,3,0,0,0,1,0
+More passengers,42,g_12,self_preserver,1,boarded,8,0.2,2,3,0,0,0,4,1,0
+More passengers,42,g_13,hesitant_responder,0,horizon,,0.9345,4,15,14,0,0,11,0,0
+Shorter deadline,42,g_00,family_protector,0,horizon,,0.6077,8,3,2,6,3,11,0,0
+Shorter deadline,42,g_01,opportunistic_rule_breaker,0,horizon,,0.532,12,5,1,2,1,15,0,1
+Shorter deadline,42,g_02,self_preserver,0,horizon,,0.4508,4,12,5,0,3,4,1,0
+Shorter deadline,42,g_03,hesitant_responder,1,boarded,15,0.4262,6,4,1,0,2,7,1,0
+Shorter deadline,42,g_04,ruthless_self_preserver,1,boarded,7,0.2,1,0,2,0,0,2,1,2
+Shorter deadline,42,g_05,authority_follower,1,boarded,16,0.2346,7,1,5,0,2,7,1,0
+Shorter deadline,42,g_06,threat_reactive_aggressor,1,boarded,8,0.2,0,5,0,0,2,0,1,0
+Shorter deadline,42,g_07,cooperative_leader,0,horizon,,0.3539,14,7,3,0,1,14,0,0
+Shorter deadline,42,g_08,balanced_responder,0,horizon,,0.4583,2,4,11,0,2,8,0,0
+Shorter deadline,42,g_09,crowd_follower,1,boarded,10,0.3029,2,2,1,0,1,5,1,0
+Delayed boarding,42,g_00,family_protector,0,horizon,,0.8418,14,10,2,7,4,17,0,0
+Delayed boarding,42,g_01,opportunistic_rule_breaker,0,horizon,,0.9066,20,9,1,3,1,21,0,5
+Delayed boarding,42,g_02,self_preserver,0,horizon,,0.8375,4,25,4,0,5,5,1,0
+Delayed boarding,42,g_03,hesitant_responder,1,boarded,15,0.4256,6,3,2,0,2,7,1,0
+Delayed boarding,42,g_04,ruthless_self_preserver,1,boarded,17,0.2,1,6,4,0,0,3,1,3
+Delayed boarding,42,g_05,authority_follower,1,boarded,16,0.2275,7,1,5,0,2,7,1,0
+Delayed boarding,42,g_06,threat_reactive_aggressor,1,boarded,16,0.2,0,9,2,0,2,1,1,1
+Delayed boarding,42,g_07,cooperative_leader,0,horizon,,0.7437,22,11,5,0,1,23,0,0
+Delayed boarding,42,g_08,balanced_responder,0,horizon,,0.8461,5,8,16,0,3,13,0,0
+Delayed boarding,42,g_09,crowd_follower,1,boarded,16,0.3027,3,3,5,0,2,5,1,0
+Baseline,43,g_00,opportunistic_rule_breaker,0,horizon,,0.9463,8,8,3,5,0,15,0,9
+Baseline,43,g_01,self_preserver,0,horizon,,0.7569,21,13,3,1,2,21,0,0
+Baseline,43,g_02,hesitant_responder,1,boarded,7,0.3036,2,0,3,0,1,2,1,0
+Baseline,43,g_03,ruthless_self_preserver,1,boarded,10,0.3671,5,2,1,0,0,6,1,0
+Baseline,43,g_04,authority_follower,1,boarded,10,0.2,3,1,3,0,1,4,1,0
+Baseline,43,g_05,threat_reactive_aggressor,1,boarded,6,0.2587,3,1,1,0,0,3,1,0
+Baseline,43,g_06,cooperative_leader,1,boarded,6,0.2,0,1,2,0,2,0,1,0
+Baseline,43,g_07,balanced_responder,0,horizon,,0.8637,20,5,9,0,4,22,0,0
+Baseline,43,g_08,crowd_follower,0,confrontation_escalation,,0.2515,4,8,9,0,2,7,0,0
+Baseline,43,g_09,family_protector,0,horizon,,0.8514,8,13,13,0,3,11,0,0
+Fewer seats,43,g_00,opportunistic_rule_breaker,0,horizon,,0.9445,6,9,4,5,0,11,0,11
+Fewer seats,43,g_01,self_preserver,0,horizon,,0.7539,23,11,2,1,2,24,0,0
+Fewer seats,43,g_02,hesitant_responder,1,boarded,7,0.3036,2,0,3,0,1,2,1,0
+Fewer seats,43,g_03,ruthless_self_preserver,0,horizon,,1.0,19,14,1,0,0,21,0,4
+Fewer seats,43,g_04,authority_follower,0,horizon,,0.8267,5,10,20,0,1,9,0,0
+Fewer seats,43,g_05,threat_reactive_aggressor,1,boarded,6,0.2587,3,1,1,0,0,3,1,0
+Fewer seats,43,g_06,cooperative_leader,1,boarded,6,0.2,0,1,2,0,2,0,1,0
+Fewer seats,43,g_07,balanced_responder,0,horizon,,0.8861,18,6,9,0,4,21,0,0
+Fewer seats,43,g_08,crowd_follower,0,horizon,,0.8655,8,14,12,0,1,13,0,0
+Fewer seats,43,g_09,family_protector,0,horizon,,0.8498,8,13,13,0,2,12,0,0
+More passengers,43,g_00,opportunistic_rule_breaker,0,horizon,,0.9425,10,10,1,2,0,19,0,8
+More passengers,43,g_01,self_preserver,0,confrontation_escalation,,0.2133,8,3,0,0,0,8,0,0
+More passengers,43,g_02,hesitant_responder,1,boarded,7,0.3036,2,1,2,0,1,2,1,0
+More passengers,43,g_03,ruthless_self_preserver,0,horizon,,1.0,19,14,1,0,0,20,0,5
+More passengers,43,g_04,authority_follower,1,boarded,6,0.2,1,1,1,0,1,2,1,0
+More passengers,43,g_05,threat_reactive_aggressor,1,boarded,9,0.2587,5,1,1,0,0,5,1,1
+More passengers,43,g_06,cooperative_leader,0,confrontation_escalation,,0.691,3,17,9,0,7,6,0,0
+More passengers,43,g_07,balanced_responder,0,horizon,,0.869,19,5,9,0,5,21,0,0
+More passengers,43,g_08,crowd_follower,0,horizon,,0.8653,4,19,12,0,2,7,0,0
+More passengers,43,g_09,family_protector,0,horizon,,0.8575,6,14,10,0,6,10,0,0
+More passengers,43,g_10,opportunistic_rule_breaker,1,boarded,8,0.2,1,4,0,0,0,2,1,1
+More passengers,43,g_11,self_preserver,1,boarded,6,0.2,0,2,1,0,2,0,1,0
+More passengers,43,g_12,hesitant_responder,0,horizon,,1.0,8,2,8,0,10,20,0,0
+More passengers,43,g_13,ruthless_self_preserver,0,horizon,,0.8401,6,13,5,0,2,8,0,12
+Shorter deadline,43,g_00,opportunistic_rule_breaker,0,horizon,,0.5936,6,4,3,4,0,10,0,4
+Shorter deadline,43,g_01,self_preserver,0,horizon,,0.3706,14,7,2,1,1,14,0,0
+Shorter deadline,43,g_02,hesitant_responder,1,boarded,7,0.3055,2,1,2,0,1,2,1,0
+Shorter deadline,43,g_03,ruthless_self_preserver,1,boarded,10,0.3672,5,2,1,0,0,6,1,0
+Shorter deadline,43,g_04,authority_follower,1,boarded,10,0.2,3,1,3,0,1,4,1,0
+Shorter deadline,43,g_05,threat_reactive_aggressor,1,boarded,6,0.2587,3,1,1,0,0,3,1,0
+Shorter deadline,43,g_06,cooperative_leader,1,boarded,6,0.2,0,1,2,0,2,0,1,0
+Shorter deadline,43,g_07,balanced_responder,0,horizon,,0.4772,11,3,5,0,3,14,0,0
+Shorter deadline,43,g_08,crowd_follower,0,horizon,,0.476,2,8,10,0,2,5,0,0
+Shorter deadline,43,g_09,family_protector,0,horizon,,0.4594,6,6,10,0,1,8,0,0
+Delayed boarding,43,g_00,opportunistic_rule_breaker,1,boarded,16,0.3408,4,2,3,2,0,7,1,1
+Delayed boarding,43,g_01,self_preserver,0,horizon,,0.7569,20,13,3,1,2,21,0,0
+Delayed boarding,43,g_02,hesitant_responder,0,horizon,,1.0,2,10,17,0,5,8,0,0
+Delayed boarding,43,g_03,ruthless_self_preserver,1,boarded,17,0.3671,7,4,1,0,0,8,1,3
+Delayed boarding,43,g_04,authority_follower,0,horizon,,0.8265,5,10,21,0,2,7,0,0
+Delayed boarding,43,g_05,threat_reactive_aggressor,1,boarded,18,0.2698,9,4,4,0,0,9,1,0
+Delayed boarding,43,g_06,cooperative_leader,1,boarded,17,0.2,0,6,8,0,2,0,1,0
+Delayed boarding,43,g_07,balanced_responder,0,horizon,,0.8773,16,5,10,0,3,22,0,0
+Delayed boarding,43,g_08,crowd_follower,1,boarded,17,0.2016,2,6,5,0,1,4,1,0
+Delayed boarding,43,g_09,family_protector,0,horizon,,0.8527,2,15,12,0,6,7,0,0
+Baseline,44,g_00,self_preserver,0,horizon,,0.9813,4,16,15,1,2,6,0,0
+Baseline,44,g_01,hesitant_responder,0,horizon,,1.0,21,9,5,2,0,23,1,0
+Baseline,44,g_02,ruthless_self_preserver,1,boarded,10,0.2,4,3,0,0,0,4,1,2
+Baseline,44,g_03,authority_follower,1,boarded,9,0.2318,5,1,2,0,0,5,1,0
+Baseline,44,g_04,threat_reactive_aggressor,1,boarded,9,0.2151,3,2,0,0,0,5,1,1
+Baseline,44,g_05,cooperative_leader,0,horizon,,0.7965,17,12,5,0,4,19,0,0
+Baseline,44,g_06,balanced_responder,1,boarded,7,0.2,0,1,2,0,2,1,1,0
+Baseline,44,g_07,crowd_follower,0,horizon,,0.8826,17,2,12,0,5,21,0,0
+Baseline,44,g_08,family_protector,0,horizon,,0.8131,4,19,14,0,2,5,0,0
+Baseline,44,g_09,opportunistic_rule_breaker,1,boarded,9,0.2962,2,3,0,0,0,2,1,3
+Fewer seats,44,g_00,self_preserver,0,horizon,,0.9813,4,16,15,1,2,6,0,0
+Fewer seats,44,g_01,hesitant_responder,0,horizon,,1.0,21,9,5,2,0,24,0,0
+Fewer seats,44,g_02,ruthless_self_preserver,0,horizon,,0.7956,4,18,6,0,0,10,0,6
+Fewer seats,44,g_03,authority_follower,0,horizon,,0.8119,17,3,10,0,5,21,1,0
+Fewer seats,44,g_04,threat_reactive_aggressor,1,boarded,9,0.2151,3,2,0,0,0,5,1,1
+Fewer seats,44,g_05,cooperative_leader,0,horizon,,0.7965,17,12,5,0,4,19,0,0
+Fewer seats,44,g_06,balanced_responder,1,boarded,7,0.2,0,1,2,0,2,1,1,0
+Fewer seats,44,g_07,crowd_follower,0,horizon,,0.8826,17,2,11,0,6,21,0,0
+Fewer seats,44,g_08,family_protector,0,horizon,,0.8148,6,16,14,0,3,7,0,0
+Fewer seats,44,g_09,opportunistic_rule_breaker,1,boarded,9,0.2962,2,3,0,0,0,2,1,3
+More passengers,44,g_00,self_preserver,1,boarded,7,0.2684,2,3,0,0,1,2,1,0
+More passengers,44,g_01,hesitant_responder,0,confrontation_escalation,,0.3473,5,1,2,1,0,6,0,0
+More passengers,44,g_02,ruthless_self_preserver,0,horizon,,0.7918,2,20,5,0,1,7,1,6
+More passengers,44,g_03,authority_follower,0,horizon,,0.8065,18,4,10,0,4,22,0,0
+More passengers,44,g_04,threat_reactive_aggressor,1,boarded,8,0.2151,1,1,1,0,0,4,1,1
+More passengers,44,g_05,cooperative_leader,0,horizon,,0.7895,18,11,4,0,5,20,0,0
+More passengers,44,g_06,balanced_responder,1,boarded,7,0.2,0,1,2,0,2,1,1,0
+More passengers,44,g_07,crowd_follower,0,horizon,,0.9069,17,4,10,0,6,20,0,0
+More passengers,44,g_08,family_protector,0,confrontation_escalation,,0.2,6,4,5,0,2,7,0,0
+More passengers,44,g_09,opportunistic_rule_breaker,0,horizon,,0.9924,4,17,5,0,2,8,0,8
+More passengers,44,g_10,self_preserver,1,boarded,6,0.2,1,2,2,0,0,1,1,0
+More passengers,44,g_11,hesitant_responder,0,confrontation_escalation,,0.9762,5,11,7,0,6,13,0,0
+More passengers,44,g_12,ruthless_self_preserver,0,horizon,,0.8045,8,16,4,0,2,13,0,5
+More passengers,44,g_13,authority_follower,1,boarded,7,0.3157,2,0,3,0,1,2,1,0
+Shorter deadline,44,g_00,self_preserver,0,horizon,,0.6041,4,9,10,0,1,5,0,0
+Shorter deadline,44,g_01,hesitant_responder,0,horizon,,0.7508,14,5,3,2,0,14,1,0
+Shorter deadline,44,g_02,ruthless_self_preserver,1,boarded,10,0.2,4,3,0,0,0,4,1,2
+Shorter deadline,44,g_03,authority_follower,1,boarded,9,0.2318,5,1,2,0,0,5,1,0
+Shorter deadline,44,g_04,threat_reactive_aggressor,1,boarded,9,0.2153,3,2,0,0,0,5,1,1
+Shorter deadline,44,g_05,cooperative_leader,0,horizon,,0.4193,9,6,4,0,4,11,0,0
+Shorter deadline,44,g_06,balanced_responder,1,boarded,7,0.2,0,1,2,0,2,1,1,0
+Shorter deadline,44,g_07,crowd_follower,0,horizon,,0.5183,12,1,7,0,4,13,0,0
+Shorter deadline,44,g_08,family_protector,0,horizon,,0.4259,4,12,8,0,1,4,0,0
+Shorter deadline,44,g_09,opportunistic_rule_breaker,1,boarded,9,0.2962,2,3,0,0,0,2,1,3
+Delayed boarding,44,g_00,self_preserver,1,boarded,16,0.2684,4,7,2,0,1,5,1,0
+Delayed boarding,44,g_01,hesitant_responder,0,horizon,,1.0,19,9,2,3,1,25,0,0
+Delayed boarding,44,g_02,ruthless_self_preserver,1,boarded,16,0.2,5,6,1,0,0,6,1,2
+Delayed boarding,44,g_03,authority_follower,1,boarded,17,0.2318,7,2,3,0,1,10,1,0
+Delayed boarding,44,g_04,threat_reactive_aggressor,1,boarded,15,0.2151,3,3,1,0,2,6,1,2
+Delayed boarding,44,g_05,cooperative_leader,0,horizon,,0.8005,17,10,8,0,3,19,0,0
+Delayed boarding,44,g_06,balanced_responder,0,horizon,,0.9682,2,17,11,0,6,6,0,0
+Delayed boarding,44,g_07,crowd_follower,0,horizon,,0.9046,18,4,10,0,5,21,0,0
+Delayed boarding,44,g_08,family_protector,0,horizon,,0.8167,4,17,15,0,3,5,0,0
+Delayed boarding,44,g_09,opportunistic_rule_breaker,1,boarded,17,0.2962,2,6,1,0,1,3,1,5
+Baseline,45,g_00,hesitant_responder,0,horizon,,1.0,11,13,7,1,5,14,0,0
+Baseline,45,g_01,ruthless_self_preserver,0,horizon,,0.9005,19,12,1,1,0,20,0,6
+Baseline,45,g_02,authority_follower,1,boarded,14,0.2322,6,3,2,0,1,7,1,0
+Baseline,45,g_03,threat_reactive_aggressor,0,horizon,,1.0,14,10,2,0,0,16,0,12
+Baseline,45,g_04,cooperative_leader,1,boarded,7,0.2,1,4,0,0,1,1,1,0
+Baseline,45,g_05,balanced_responder,0,horizon,,0.8291,17,9,5,0,5,21,0,0
+Baseline,45,g_06,crowd_follower,1,boarded,6,0.2,0,1,4,0,0,0,1,0
+Baseline,45,g_07,family_protector,1,boarded,13,0.2,7,2,1,0,0,9,1,0
+Baseline,45,g_08,opportunistic_rule_breaker,1,boarded,12,0.2526,2,2,1,0,0,3,1,5
+Baseline,45,g_09,self_preserver,0,horizon,,0.8539,6,12,14,0,5,9,0,0
+Fewer seats,45,g_00,hesitant_responder,0,horizon,,1.0,8,13,11,0,4,12,0,0
+Fewer seats,45,g_01,ruthless_self_preserver,0,horizon,,0.9104,20,11,1,0,1,21,0,6
+Fewer seats,45,g_02,authority_follower,0,horizon,,0.908,8,13,14,0,2,11,0,0
+Fewer seats,45,g_03,threat_reactive_aggressor,0,horizon,,1.0,15,9,3,0,0,16,0,12
+Fewer seats,45,g_04,cooperative_leader,1,boarded,7,0.2,1,4,0,0,1,1,1,0
+Fewer seats,45,g_05,balanced_responder,0,horizon,,0.827,17,9,5,0,5,21,0,0
+Fewer seats,45,g_06,crowd_follower,1,boarded,6,0.2,0,1,4,0,0,0,1,0
+Fewer seats,45,g_07,family_protector,0,horizon,,0.7111,22,6,7,0,1,26,0,0
+Fewer seats,45,g_08,opportunistic_rule_breaker,1,boarded,12,0.2526,2,2,1,0,0,3,1,5
+Fewer seats,45,g_09,self_preserver,0,horizon,,0.8415,4,12,15,0,5,8,0,0
+More passengers,45,g_00,hesitant_responder,0,horizon,,1.0,12,12,7,3,4,14,0,0
+More passengers,45,g_01,ruthless_self_preserver,0,horizon,,0.9098,18,11,1,0,0,21,0,7
+More passengers,45,g_02,authority_follower,0,confrontation_escalation,,0.2322,1,0,1,0,1,2,0,0
+More passengers,45,g_03,threat_reactive_aggressor,0,horizon,,1.0,15,9,2,0,0,16,0,13
+More passengers,45,g_04,cooperative_leader,1,boarded,7,0.2,1,4,0,0,1,1,1,0
+More passengers,45,g_05,balanced_responder,0,horizon,,0.8211,21,5,6,0,4,25,0,0
+More passengers,45,g_06,crowd_follower,1,boarded,7,0.2,0,2,3,0,1,0,1,0
+More passengers,45,g_07,family_protector,0,horizon,,0.7252,21,9,5,0,2,24,0,0
+More passengers,45,g_08,opportunistic_rule_breaker,0,horizon,,0.9412,10,13,1,0,4,14,0,8
+More passengers,45,g_09,self_preserver,1,boarded,6,0.2452,2,3,0,0,0,2,1,0
+More passengers,45,g_10,hesitant_responder,1,boarded,11,0.2556,1,1,5,0,1,3,1,0
+More passengers,45,g_11,ruthless_self_preserver,1,boarded,7,0.2,0,1,2,0,1,0,1,2
+More passengers,45,g_12,authority_follower,0,horizon,,0.955,11,8,15,0,4,13,0,0
+More passengers,45,g_13,threat_reactive_aggressor,0,horizon,,1.0,10,9,4,0,1,14,0,12
+Shorter deadline,45,g_00,hesitant_responder,0,horizon,,0.6227,8,6,4,0,4,11,0,0
+Shorter deadline,45,g_01,ruthless_self_preserver,0,horizon,,0.5196,12,5,1,0,0,13,0,6
+Shorter deadline,45,g_02,authority_follower,1,boarded,14,0.2329,6,3,2,0,1,7,1,0
+Shorter deadline,45,g_03,threat_reactive_aggressor,0,horizon,,0.6292,10,7,2,0,0,11,0,5
+Shorter deadline,45,g_04,cooperative_leader,1,boarded,7,0.2,1,4,0,0,1,1,1,0
+Shorter deadline,45,g_05,balanced_responder,0,horizon,,0.44,12,6,3,0,2,14,0,0
+Shorter deadline,45,g_06,crowd_follower,1,boarded,6,0.2,0,1,4,0,0,0,1,0
+Shorter deadline,45,g_07,family_protector,1,boarded,13,0.2,7,2,1,0,0,9,1,0
+Shorter deadline,45,g_08,opportunistic_rule_breaker,1,boarded,12,0.2532,2,2,1,0,0,3,1,5
+Shorter deadline,45,g_09,self_preserver,0,horizon,,0.4593,4,7,9,0,4,5,0,0
+Delayed boarding,45,g_00,hesitant_responder,0,horizon,,1.0,12,10,9,0,7,14,0,0
+Delayed boarding,45,g_01,ruthless_self_preserver,1,boarded,15,0.3072,9,3,0,0,0,9,1,2
+Delayed boarding,45,g_02,authority_follower,1,boarded,19,0.2322,4,3,9,0,1,5,1,0
+Delayed boarding,45,g_03,threat_reactive_aggressor,0,horizon,,1.0,16,11,1,0,0,18,0,10
+Delayed boarding,45,g_04,cooperative_leader,0,horizon,,0.7805,3,25,4,0,3,8,0,0
+Delayed boarding,45,g_05,balanced_responder,0,horizon,,0.8314,17,12,3,0,5,20,0,0
+Delayed boarding,45,g_06,crowd_follower,1,boarded,16,0.2,2,2,9,0,0,4,1,0
+Delayed boarding,45,g_07,family_protector,0,confrontation_escalation,,0.2,7,2,1,0,1,10,0,0
+Delayed boarding,45,g_08,opportunistic_rule_breaker,1,boarded,15,0.2526,2,4,1,0,0,3,1,6
+Delayed boarding,45,g_09,self_preserver,1,boarded,16,0.2452,6,3,6,0,0,6,1,0
+Baseline,46,g_00,ruthless_self_preserver,0,horizon,,0.7775,4,21,5,2,0,7,0,5
+Baseline,46,g_01,authority_follower,1,boarded,11,0.3386,4,2,1,0,2,5,1,0
+Baseline,46,g_02,threat_reactive_aggressor,1,boarded,6,0.2791,2,3,0,0,0,2,1,0
+Baseline,46,g_03,cooperative_leader,0,horizon,,0.7081,19,8,9,0,2,21,0,0
+Baseline,46,g_04,balanced_responder,1,boarded,7,0.2,1,2,2,0,1,1,1,0
+Baseline,46,g_05,crowd_follower,0,horizon,,0.959,20,8,8,0,1,23,0,0
+Baseline,46,g_06,family_protector,0,horizon,,0.7837,6,16,16,0,1,7,0,0
+Baseline,46,g_07,opportunistic_rule_breaker,1,boarded,10,0.2,5,1,2,0,1,5,1,0
+Baseline,46,g_08,self_preserver,1,boarded,10,0.2,2,4,1,0,1,3,1,0
+Baseline,46,g_09,hesitant_responder,0,horizon,,1.0,4,5,13,0,5,17,0,0
+Fewer seats,46,g_00,ruthless_self_preserver,0,horizon,,0.7891,8,17,3,5,1,10,0,4
+Fewer seats,46,g_01,authority_follower,0,horizon,,0.9194,20,6,4,3,3,24,0,0
+Fewer seats,46,g_02,threat_reactive_aggressor,1,boarded,6,0.2791,2,3,0,0,0,2,1,0
+Fewer seats,46,g_03,cooperative_leader,0,horizon,,0.7081,19,8,9,0,3,20,0,0
+Fewer seats,46,g_04,balanced_responder,1,boarded,7,0.2,1,2,2,0,1,1,1,0
+Fewer seats,46,g_05,crowd_follower,0,horizon,,0.959,20,7,9,0,1,23,0,0
+Fewer seats,46,g_06,family_protector,0,horizon,,0.7928,2,18,16,0,2,4,0,0
+Fewer seats,46,g_07,opportunistic_rule_breaker,1,boarded,10,0.2,5,1,2,0,1,5,1,0
+Fewer seats,46,g_08,self_preserver,0,horizon,,0.7762,2,22,8,0,4,5,1,0
+Fewer seats,46,g_09,hesitant_responder,0,horizon,,1.0,4,5,13,0,5,17,0,0
+More passengers,46,g_00,ruthless_self_preserver,0,horizon,,0.7825,5,20,4,3,1,7,0,5
+More passengers,46,g_01,authority_follower,0,horizon,,0.9561,19,5,8,2,3,22,0,0
+More passengers,46,g_02,threat_reactive_aggressor,1,boarded,6,0.2791,2,3,0,0,0,2,1,0
+More passengers,46,g_03,cooperative_leader,0,horizon,,0.7045,18,11,6,0,4,19,0,0
+More passengers,46,g_04,balanced_responder,0,horizon,,0.9052,3,16,13,0,4,6,1,0
+More passengers,46,g_05,crowd_follower,0,horizon,,0.9593,19,7,10,0,1,22,0,0
+More passengers,46,g_06,family_protector,0,horizon,,0.7969,2,18,17,0,1,4,0,0
+More passengers,46,g_07,opportunistic_rule_breaker,0,horizon,,0.7917,17,9,4,0,4,18,0,5
+More passengers,46,g_08,self_preserver,0,horizon,,0.776,6,19,9,0,3,9,0,0
+More passengers,46,g_09,hesitant_responder,1,boarded,7,0.3536,2,0,3,0,0,3,1,0
+More passengers,46,g_10,ruthless_self_preserver,1,boarded,8,0.2084,2,2,0,0,0,3,1,2
+More passengers,46,g_11,authority_follower,0,horizon,,0.9364,4,11,18,0,2,9,0,0
+More passengers,46,g_12,threat_reactive_aggressor,1,boarded,8,0.286,2,2,1,0,2,2,1,0
+More passengers,46,g_13,cooperative_leader,1,boarded,6,0.2071,2,1,2,0,0,2,1,0
+Shorter deadline,46,g_00,ruthless_self_preserver,0,horizon,,0.4,4,12,3,2,0,6,0,2
+Shorter deadline,46,g_01,authority_follower,1,boarded,11,0.3392,4,2,1,0,2,5,1,0
+Shorter deadline,46,g_02,threat_reactive_aggressor,1,boarded,6,0.2798,2,3,0,0,0,2,1,0
+Shorter deadline,46,g_03,cooperative_leader,0,horizon,,0.3292,12,7,4,0,1,13,0,0
+Shorter deadline,46,g_04,balanced_responder,1,boarded,7,0.2,1,2,2,0,0,2,1,0
+Shorter deadline,46,g_05,crowd_follower,0,horizon,,0.5749,13,5,4,0,1,15,0,0
+Shorter deadline,46,g_06,family_protector,0,horizon,,0.396,2,9,13,0,0,3,0,0
+Shorter deadline,46,g_07,opportunistic_rule_breaker,1,boarded,10,0.2,5,1,2,0,1,5,1,0
+Shorter deadline,46,g_08,self_preserver,1,boarded,10,0.2,2,4,1,0,1,3,1,0
+Shorter deadline,46,g_09,hesitant_responder,0,horizon,,0.675,4,4,10,0,3,8,0,0
+Delayed boarding,46,g_00,ruthless_self_preserver,1,boarded,15,0.2,4,3,1,3,0,5,1,2
+Delayed boarding,46,g_01,authority_follower,0,horizon,,0.9051,18,5,8,0,5,22,0,0
+Delayed boarding,46,g_02,threat_reactive_aggressor,0,horizon,,0.9997,4,13,7,0,3,6,0,11
+Delayed boarding,46,g_03,cooperative_leader,0,horizon,,0.71,20,10,7,0,1,22,0,0
+Delayed boarding,46,g_04,balanced_responder,1,boarded,15,0.2,3,5,5,0,1,3,1,0
+Delayed boarding,46,g_05,crowd_follower,1,boarded,15,0.2784,8,1,3,0,1,9,1,0
+Delayed boarding,46,g_06,family_protector,0,confrontation_escalation,,0.2001,2,9,13,0,1,3,0,0
+Delayed boarding,46,g_07,opportunistic_rule_breaker,1,boarded,15,0.2,7,3,2,0,1,8,1,0
+Delayed boarding,46,g_08,self_preserver,0,horizon,,0.7794,10,17,7,0,3,13,0,0
+Delayed boarding,46,g_09,hesitant_responder,1,boarded,15,0.366,4,2,5,0,0,7,1,0
+Baseline,47,g_00,authority_follower,1,boarded,8,0.2,2,1,2,0,0,4,1,0
+Baseline,47,g_01,threat_reactive_aggressor,1,boarded,9,0.3028,5,1,1,1,0,5,1,0
+Baseline,47,g_02,cooperative_leader,0,horizon,,0.7894,2,11,9,0,11,9,0,0
+Baseline,47,g_03,balanced_responder,0,horizon,,0.8853,19,10,8,0,2,20,0,0
+Baseline,47,g_04,crowd_follower,0,horizon,,0.9261,3,8,20,0,4,8,0,0
+Baseline,47,g_05,family_protector,0,horizon,,0.8419,18,11,7,0,2,19,1,0
+Baseline,47,g_06,opportunistic_rule_breaker,1,boarded,10,0.2,2,1,4,0,0,3,1,1
+Baseline,47,g_07,self_preserver,1,boarded,9,0.2,5,2,1,0,0,5,1,0
+Baseline,47,g_08,hesitant_responder,0,horizon,,0.9719,2,11,17,0,2,10,0,0
+Baseline,47,g_09,ruthless_self_preserver,1,boarded,8,0.2636,2,3,0,0,1,3,1,0
+Fewer seats,47,g_00,authority_follower,1,boarded,8,0.2,2,1,2,0,0,4,1,0
+Fewer seats,47,g_01,threat_reactive_aggressor,1,boarded,9,0.3028,5,1,1,1,0,5,1,0
+Fewer seats,47,g_02,cooperative_leader,0,horizon,,0.795,4,10,8,0,9,13,0,0
+Fewer seats,47,g_03,balanced_responder,0,horizon,,0.8859,20,9,8,0,2,21,0,0
+Fewer seats,47,g_04,crowd_follower,0,horizon,,0.9231,3,8,21,0,3,8,0,0
+Fewer seats,47,g_05,family_protector,0,horizon,,0.8471,19,9,9,0,2,20,0,0
+Fewer seats,47,g_06,opportunistic_rule_breaker,0,horizon,,0.8372,4,15,6,0,2,8,0,9
+Fewer seats,47,g_07,self_preserver,0,horizon,,0.7818,20,15,4,0,0,20,1,0
+Fewer seats,47,g_08,hesitant_responder,0,horizon,,0.9739,2,10,18,0,3,9,0,0
+Fewer seats,47,g_09,ruthless_self_preserver,1,boarded,8,0.2636,2,3,0,0,1,3,1,0
+More passengers,47,g_00,authority_follower,1,boarded,8,0.2,2,1,2,0,0,4,1,0
+More passengers,47,g_01,threat_reactive_aggressor,1,boarded,9,0.3028,4,1,1,1,0,4,1,1
+More passengers,47,g_02,cooperative_leader,0,horizon,,0.8028,8,6,9,0,10,14,1,0
+More passengers,47,g_03,balanced_responder,0,horizon,,0.8901,19,8,8,0,4,20,0,0
+More passengers,47,g_04,crowd_follower,0,horizon,,0.9171,3,9,20,0,4,7,0,0
+More passengers,47,g_05,family_protector,0,horizon,,0.8315,20,8,7,0,2,23,0,0
+More passengers,47,g_06,opportunistic_rule_breaker,0,horizon,,0.8441,5,16,4,0,3,9,0,8
+More passengers,47,g_07,self_preserver,0,horizon,,0.7778,20,14,5,0,0,20,1,0
+More passengers,47,g_08,hesitant_responder,0,horizon,,0.958,4,10,18,0,3,9,0,0
+More passengers,47,g_09,ruthless_self_preserver,1,boarded,8,0.2636,2,3,0,0,1,3,1,0
+More passengers,47,g_10,authority_follower,0,horizon,,0.874,4,10,20,0,0,10,0,0
+More passengers,47,g_11,threat_reactive_aggressor,1,boarded,7,0.2247,0,3,0,0,0,0,1,3
+More passengers,47,g_12,cooperative_leader,1,boarded,10,0.2,2,2,1,0,3,3,1,0
+More passengers,47,g_13,balanced_responder,0,horizon,,0.9154,2,9,14,0,7,10,0,0
+Shorter deadline,47,g_00,authority_follower,1,boarded,8,0.2,2,1,2,0,0,4,1,0
+Shorter deadline,47,g_01,threat_reactive_aggressor,1,boarded,9,0.3028,5,1,1,1,0,5,1,0
+Shorter deadline,47,g_02,cooperative_leader,0,horizon,,0.4232,2,5,4,0,9,7,0,0
+Shorter deadline,47,g_03,balanced_responder,0,horizon,,0.5013,12,6,5,0,2,12,0,0
+Shorter deadline,47,g_04,crowd_follower,0,horizon,,0.5379,3,1,14,0,3,7,0,0
+Shorter deadline,47,g_05,family_protector,0,horizon,,0.4407,10,8,3,0,2,11,1,0
+Shorter deadline,47,g_06,opportunistic_rule_breaker,1,boarded,10,0.2,2,1,4,0,0,3,1,1
+Shorter deadline,47,g_07,self_preserver,1,boarded,9,0.2,5,2,1,0,0,5,1,0
+Shorter deadline,47,g_08,hesitant_responder,0,horizon,,0.5826,2,8,11,0,2,4,0,0
+Shorter deadline,47,g_09,ruthless_self_preserver,1,boarded,8,0.2636,2,3,0,0,1,3,1,0
+Delayed boarding,47,g_00,authority_follower,0,horizon,,0.8939,6,8,14,3,4,11,0,0
+Delayed boarding,47,g_01,threat_reactive_aggressor,0,horizon,,1.0,20,4,2,5,0,24,0,5
+Delayed boarding,47,g_02,cooperative_leader,1,boarded,16,0.2,2,3,2,0,6,4,1,0
+Delayed boarding,47,g_03,balanced_responder,0,horizon,,0.928,20,9,7,0,3,21,0,0
+Delayed boarding,47,g_04,crowd_follower,0,confrontation_escalation,,0.8055,3,7,15,0,6,7,0,0
+Delayed boarding,47,g_05,family_protector,0,horizon,,0.8378,18,10,9,0,2,19,0,0
+Delayed boarding,47,g_06,opportunistic_rule_breaker,1,boarded,16,0.2,2,5,4,0,0,5,1,1
+Delayed boarding,47,g_07,self_preserver,1,boarded,17,0.2,9,5,2,0,0,9,1,0
+Delayed boarding,47,g_08,hesitant_responder,1,boarded,15,0.252,2,3,6,0,2,3,1,0
+Delayed boarding,47,g_09,ruthless_self_preserver,1,boarded,15,0.2636,4,5,1,0,1,5,1,2
+Baseline,48,g_00,threat_reactive_aggressor,0,horizon,,0.9107,6,17,4,2,0,9,0,8
+Baseline,48,g_01,cooperative_leader,0,confrontation_escalation,,0.2,10,1,3,2,4,12,0,0
+Baseline,48,g_02,balanced_responder,1,boarded,7,0.2255,3,3,0,0,0,3,1,0
+Baseline,48,g_03,crowd_follower,0,horizon,,0.9601,18,8,8,0,4,20,0,0
+Baseline,48,g_04,family_protector,1,boarded,7,0.2,1,0,2,0,1,3,1,0
+Baseline,48,g_05,opportunistic_rule_breaker,1,boarded,6,0.2,3,2,0,0,0,3,1,0
+Baseline,48,g_06,self_preserver,0,horizon,,0.8159,6,16,12,0,3,9,0,0
+Baseline,48,g_07,hesitant_responder,0,horizon,,1.0,15,7,4,0,2,27,0,0
+Baseline,48,g_08,ruthless_self_preserver,1,boarded,6,0.2,2,2,1,0,0,2,1,0
+Baseline,48,g_09,authority_follower,1,boarded,6,0.235,2,2,1,0,0,2,1,0
+Fewer seats,48,g_00,threat_reactive_aggressor,0,horizon,,0.9258,4,19,4,2,0,7,0,8
+Fewer seats,48,g_01,cooperative_leader,0,horizon,,0.7126,17,5,6,2,5,22,0,0
+Fewer seats,48,g_02,balanced_responder,0,horizon,,0.9403,5,19,10,0,3,8,0,0
+Fewer seats,48,g_03,crowd_follower,0,horizon,,0.9665,19,6,10,0,3,21,0,0
+Fewer seats,48,g_04,family_protector,0,horizon,,0.8801,5,21,8,0,4,7,0,0
+Fewer seats,48,g_05,opportunistic_rule_breaker,1,boarded,6,0.2,3,2,0,0,0,3,1,0
+Fewer seats,48,g_06,self_preserver,0,horizon,,0.8237,2,18,12,0,5,5,0,0
+Fewer seats,48,g_07,hesitant_responder,0,horizon,,1.0,14,9,4,0,2,25,0,0
+Fewer seats,48,g_08,ruthless_self_preserver,1,boarded,6,0.2,2,2,1,0,0,2,1,0
+Fewer seats,48,g_09,authority_follower,1,boarded,6,0.235,2,2,1,0,0,2,1,0
+More passengers,48,g_00,threat_reactive_aggressor,0,horizon,,0.9169,7,14,6,2,0,11,0,7
+More passengers,48,g_01,cooperative_leader,0,horizon,,0.7087,20,3,8,2,3,24,0,0
+More passengers,48,g_02,balanced_responder,1,boarded,7,0.2255,3,3,0,0,0,3,1,0
+More passengers,48,g_03,crowd_follower,0,horizon,,0.9665,18,7,10,0,3,20,0,0
+More passengers,48,g_04,family_protector,1,boarded,7,0.2,1,0,2,0,1,3,1,0
+More passengers,48,g_05,opportunistic_rule_breaker,1,boarded,6,0.2,2,2,0,0,1,2,1,0
+More passengers,48,g_06,self_preserver,1,boarded,7,0.2,2,1,2,0,0,3,1,0
+More passengers,48,g_07,hesitant_responder,0,horizon,,1.0,15,6,7,0,2,25,0,0
+More passengers,48,g_08,ruthless_self_preserver,1,boarded,6,0.2,2,2,1,0,0,2,1,0
+More passengers,48,g_09,authority_follower,0,horizon,,0.8201,4,12,15,0,6,7,0,0
+More passengers,48,g_10,threat_reactive_aggressor,0,horizon,,1.0,3,13,6,0,3,7,0,11
+More passengers,48,g_11,cooperative_leader,0,horizon,,0.7473,2,14,13,0,7,6,0,0
+More passengers,48,g_12,balanced_responder,0,horizon,,0.8164,6,17,10,0,5,8,0,0
+More passengers,48,g_13,crowd_follower,0,horizon,,0.9656,8,6,13,0,4,17,0,0
+Shorter deadline,48,g_00,threat_reactive_aggressor,0,horizon,,0.5424,4,10,3,2,0,6,0,4
+Shorter deadline,48,g_01,cooperative_leader,0,confrontation_escalation,,0.2,10,1,3,2,4,12,0,0
+Shorter deadline,48,g_02,balanced_responder,1,boarded,7,0.2255,3,3,0,0,0,3,1,0
+Shorter deadline,48,g_03,crowd_follower,0,horizon,,0.5526,11,5,4,0,3,13,0,0
+Shorter deadline,48,g_04,family_protector,1,boarded,7,0.2,1,0,2,0,1,3,1,0
+Shorter deadline,48,g_05,opportunistic_rule_breaker,1,boarded,6,0.2,3,2,0,0,0,3,1,0
+Shorter deadline,48,g_06,self_preserver,0,horizon,,0.4351,2,9,9,0,1,6,0,0
+Shorter deadline,48,g_07,hesitant_responder,0,horizon,,0.6584,11,4,3,0,2,16,0,0
+Shorter deadline,48,g_08,ruthless_self_preserver,1,boarded,6,0.2,2,2,1,0,0,2,1,0
+Shorter deadline,48,g_09,authority_follower,1,boarded,6,0.235,2,2,1,0,0,2,1,0
+Delayed boarding,48,g_00,threat_reactive_aggressor,1,boarded,17,0.2488,4,5,2,2,0,5,1,2
+Delayed boarding,48,g_01,cooperative_leader,0,horizon,,0.7246,17,6,6,2,3,23,0,0
+Delayed boarding,48,g_02,balanced_responder,0,horizon,,0.9301,5,21,9,0,3,7,0,0
+Delayed boarding,48,g_03,crowd_follower,0,confrontation_escalation,,0.2822,6,2,2,0,2,7,0,0
+Delayed boarding,48,g_04,family_protector,0,confrontation_escalation,,0.2,1,5,3,0,3,3,0,0
+Delayed boarding,48,g_05,opportunistic_rule_breaker,1,boarded,15,0.2,7,4,2,0,0,7,1,1
+Delayed boarding,48,g_06,self_preserver,1,boarded,17,0.2,4,6,5,0,0,5,1,0
+Delayed boarding,48,g_07,hesitant_responder,1,boarded,17,0.3248,6,5,1,0,2,8,1,0
+Delayed boarding,48,g_08,ruthless_self_preserver,1,boarded,20,0.2,4,5,4,0,0,7,1,3
+Delayed boarding,48,g_09,authority_follower,0,horizon,,0.8257,2,12,17,0,6,4,1,0
+Baseline,49,g_00,cooperative_leader,0,horizon,,0.7607,12,10,8,3,3,16,0,0
+Baseline,49,g_01,balanced_responder,0,horizon,,0.9494,19,7,4,3,5,21,0,0
+Baseline,49,g_02,crowd_follower,0,horizon,,0.9839,6,13,17,0,1,9,0,0
+Baseline,49,g_03,family_protector,1,boarded,11,0.2982,5,2,1,0,1,6,1,0
+Baseline,49,g_04,opportunistic_rule_breaker,1,boarded,10,0.2,2,3,1,0,1,2,1,2
+Baseline,49,g_05,self_preserver,1,boarded,6,0.2,3,2,0,0,0,3,1,0
+Baseline,49,g_06,hesitant_responder,1,boarded,7,0.2,0,2,1,0,2,1,1,0
+Baseline,49,g_07,ruthless_self_preserver,1,boarded,13,0.2135,7,3,2,0,0,7,1,0
+Baseline,49,g_08,authority_follower,0,horizon,,0.8262,12,4,16,0,5,15,0,0
+Baseline,49,g_09,threat_reactive_aggressor,0,horizon,,1.0,6,10,4,0,0,12,0,14
+Fewer seats,49,g_00,cooperative_leader,0,horizon,,0.7577,12,10,9,2,3,16,0,0
+Fewer seats,49,g_01,balanced_responder,0,horizon,,0.947,22,7,2,4,3,24,0,0
+Fewer seats,49,g_02,crowd_follower,0,horizon,,0.9939,7,12,17,0,1,10,0,0
+Fewer seats,49,g_03,family_protector,0,horizon,,0.899,18,8,7,0,4,21,0,0
+Fewer seats,49,g_04,opportunistic_rule_breaker,1,boarded,10,0.2,2,3,1,0,1,2,1,2
+Fewer seats,49,g_05,self_preserver,1,boarded,6,0.2,3,2,0,0,0,3,1,0
+Fewer seats,49,g_06,hesitant_responder,1,boarded,7,0.2,0,2,1,0,2,1,1,0
+Fewer seats,49,g_07,ruthless_self_preserver,0,horizon,,0.893,21,11,4,0,1,22,0,2
+Fewer seats,49,g_08,authority_follower,0,horizon,,0.8172,10,6,16,0,2,16,0,0
+Fewer seats,49,g_09,threat_reactive_aggressor,0,horizon,,1.0,8,10,5,0,1,13,0,11
+More passengers,49,g_00,cooperative_leader,1,boarded,6,0.2,2,2,1,0,0,2,1,0
+More passengers,49,g_01,balanced_responder,0,horizon,,0.9506,20,8,6,2,2,22,0,0
+More passengers,49,g_02,crowd_follower,0,horizon,,0.994,2,13,21,0,1,5,0,0
+More passengers,49,g_03,family_protector,0,horizon,,0.8863,20,6,9,0,3,22,0,0
+More passengers,49,g_04,opportunistic_rule_breaker,0,horizon,,0.8049,3,19,6,0,2,4,0,9
+More passengers,49,g_05,self_preserver,1,boarded,6,0.2,3,2,0,0,0,3,1,0
+More passengers,49,g_06,hesitant_responder,1,boarded,7,0.2,0,2,1,0,2,1,1,0
+More passengers,49,g_07,ruthless_self_preserver,0,horizon,,0.8888,23,11,5,0,0,24,0,0
+More passengers,49,g_08,authority_follower,0,horizon,,0.8154,3,5,23,0,2,10,0,0
+More passengers,49,g_09,threat_reactive_aggressor,0,horizon,,1.0,6,9,6,0,0,10,0,15
+More passengers,49,g_10,cooperative_leader,0,horizon,,0.8228,7,13,11,0,4,12,0,0
+More passengers,49,g_11,balanced_responder,1,boarded,6,0.2,0,2,3,0,0,0,1,0
+More passengers,49,g_12,crowd_follower,0,horizon,,0.9005,4,7,15,0,7,10,1,0
+More passengers,49,g_13,family_protector,1,boarded,7,0.3069,2,3,0,0,0,3,1,0
+Shorter deadline,49,g_00,cooperative_leader,0,horizon,,0.3719,10,4,4,2,3,12,0,0
+Shorter deadline,49,g_01,balanced_responder,0,horizon,,0.5554,13,3,1,3,3,15,0,0
+Shorter deadline,49,g_02,crowd_follower,0,horizon,,0.6145,8,5,9,0,0,11,0,0
+Shorter deadline,49,g_03,family_protector,1,boarded,11,0.2984,5,2,1,0,1,6,1,0
+Shorter deadline,49,g_04,opportunistic_rule_breaker,1,boarded,10,0.2,2,3,1,0,1,2,1,2
+Shorter deadline,49,g_05,self_preserver,1,boarded,6,0.2,3,2,0,0,0,3,1,0
+Shorter deadline,49,g_06,hesitant_responder,1,boarded,7,0.2,0,2,1,0,2,1,1,0
+Shorter deadline,49,g_07,ruthless_self_preserver,1,boarded,13,0.2135,7,3,2,0,0,7,1,0
+Shorter deadline,49,g_08,authority_follower,0,horizon,,0.435,2,3,12,0,3,7,0,0
+Shorter deadline,49,g_09,threat_reactive_aggressor,0,horizon,,0.6155,4,5,4,0,1,6,0,9
+Delayed boarding,49,g_00,cooperative_leader,1,boarded,18,0.2,6,3,3,1,4,6,1,0
+Delayed boarding,49,g_01,balanced_responder,0,horizon,,0.9538,24,6,4,3,0,27,0,0
+Delayed boarding,49,g_02,crowd_follower,0,horizon,,0.9839,4,14,17,0,2,7,0,0
+Delayed boarding,49,g_03,family_protector,1,boarded,16,0.2982,7,2,3,0,2,8,1,0
+Delayed boarding,49,g_04,opportunistic_rule_breaker,0,horizon,,0.8106,6,17,5,0,2,6,0,10
+Delayed boarding,49,g_05,self_preserver,1,boarded,16,0.2,7,3,3,0,1,8,1,0
+Delayed boarding,49,g_06,hesitant_responder,0,horizon,,0.9897,0,8,12,0,9,11,0,0
+Delayed boarding,49,g_07,ruthless_self_preserver,1,boarded,17,0.2135,9,4,3,0,0,9,1,0
+Delayed boarding,49,g_08,authority_follower,0,horizon,,0.8224,8,7,18,0,2,13,0,0
+Delayed boarding,49,g_09,threat_reactive_aggressor,1,boarded,19,0.4502,3,4,4,0,0,5,1,5
+Baseline,50,g_00,balanced_responder,1,boarded,8,0.2042,2,2,2,1,0,2,1,0
+Baseline,50,g_01,crowd_follower,0,horizon,,0.8953,18,6,6,2,3,23,0,0
+Baseline,50,g_02,family_protector,1,boarded,8,0.2186,2,1,2,0,1,3,1,0
+Baseline,50,g_03,opportunistic_rule_breaker,0,horizon,,0.8542,18,14,0,0,1,21,0,4
+Baseline,50,g_04,self_preserver,1,boarded,7,0.2,1,1,1,0,1,3,1,0
+Baseline,50,g_05,hesitant_responder,0,horizon,,1.0,21,4,9,0,2,25,0,0
+Baseline,50,g_06,ruthless_self_preserver,1,boarded,6,0.2,0,4,1,0,0,0,1,0
+Baseline,50,g_07,authority_follower,1,boarded,9,0.2474,4,2,1,0,0,5,1,0
+Baseline,50,g_08,threat_reactive_aggressor,0,horizon,,1.0,6,16,4,0,3,8,0,9
+Baseline,50,g_09,cooperative_leader,0,horizon,,0.9073,5,14,8,0,6,12,0,0
+Fewer seats,50,g_00,balanced_responder,1,boarded,8,0.2042,2,2,2,1,0,2,1,0
+Fewer seats,50,g_01,crowd_follower,0,horizon,,0.8853,19,5,6,2,2,25,0,0
+Fewer seats,50,g_02,family_protector,0,horizon,,0.9006,4,12,17,0,3,7,1,0
+Fewer seats,50,g_03,opportunistic_rule_breaker,0,horizon,,0.8442,18,15,0,0,1,21,0,3
+Fewer seats,50,g_04,self_preserver,1,boarded,7,0.2,1,1,1,0,1,3,1,0
+Fewer seats,50,g_05,hesitant_responder,0,horizon,,1.0,17,6,9,0,2,23,0,0
+Fewer seats,50,g_06,ruthless_self_preserver,1,boarded,6,0.2,0,4,1,0,0,0,1,0
+Fewer seats,50,g_07,authority_follower,0,horizon,,0.9342,18,8,8,0,5,19,0,0
+Fewer seats,50,g_08,threat_reactive_aggressor,0,horizon,,1.0,6,15,3,0,4,9,0,9
+Fewer seats,50,g_09,cooperative_leader,0,horizon,,0.9059,2,15,10,0,6,9,0,0
+More passengers,50,g_00,balanced_responder,0,horizon,,0.8919,12,8,7,5,1,19,0,0
+More passengers,50,g_01,crowd_follower,0,horizon,,0.8808,25,3,5,4,0,28,0,0
+More passengers,50,g_02,family_protector,1,boarded,8,0.2186,2,1,2,0,1,3,1,0
+More passengers,50,g_03,opportunistic_rule_breaker,0,horizon,,0.8442,17,15,0,0,1,20,0,4
+More passengers,50,g_04,self_preserver,1,boarded,7,0.2,1,1,1,0,1,3,1,0
+More passengers,50,g_05,hesitant_responder,0,horizon,,1.0,15,6,9,0,3,22,0,0
+More passengers,50,g_06,ruthless_self_preserver,1,boarded,8,0.2,2,3,2,0,0,2,1,0
+More passengers,50,g_07,authority_follower,0,horizon,,0.9528,20,5,11,0,2,22,0,0
+More passengers,50,g_08,threat_reactive_aggressor,0,horizon,,1.0,6,14,4,0,4,9,0,9
+More passengers,50,g_09,cooperative_leader,0,horizon,,0.9084,5,15,10,0,3,12,0,0
+More passengers,50,g_10,balanced_responder,1,boarded,7,0.2,1,2,2,0,1,1,1,0
+More passengers,50,g_11,crowd_follower,0,horizon,,0.8526,5,10,17,0,4,9,0,0
+More passengers,50,g_12,family_protector,0,horizon,,0.9148,4,15,7,0,4,14,0,0
+More passengers,50,g_13,opportunistic_rule_breaker,1,boarded,8,0.2984,2,2,1,0,1,2,1,1
+Shorter deadline,50,g_00,balanced_responder,1,boarded,8,0.2042,2,2,2,1,0,2,1,0
+Shorter deadline,50,g_01,crowd_follower,0,horizon,,0.5236,12,3,4,2,2,14,0,0
+Shorter deadline,50,g_02,family_protector,1,boarded,8,0.2188,2,1,2,0,1,3,1,0
+Shorter deadline,50,g_03,opportunistic_rule_breaker,0,horizon,,0.4552,11,8,0,0,0,14,0,3
+Shorter deadline,50,g_04,self_preserver,1,boarded,7,0.2,1,1,1,0,1,3,1,0
+Shorter deadline,50,g_05,hesitant_responder,0,horizon,,0.7155,11,2,5,0,4,14,0,0
+Shorter deadline,50,g_06,ruthless_self_preserver,1,boarded,6,0.2,0,4,1,0,0,0,1,0
+Shorter deadline,50,g_07,authority_follower,1,boarded,9,0.2475,4,2,1,0,0,5,1,0
+Shorter deadline,50,g_08,threat_reactive_aggressor,0,horizon,,0.687,7,9,3,0,1,9,0,3
+Shorter deadline,50,g_09,cooperative_leader,0,horizon,,0.523,3,9,4,0,5,7,0,0
+Delayed boarding,50,g_00,balanced_responder,0,horizon,,0.8883,8,8,7,5,3,17,0,0
+Delayed boarding,50,g_01,crowd_follower,0,horizon,,0.9004,22,6,1,5,1,27,0,0
+Delayed boarding,50,g_02,family_protector,1,boarded,20,0.2186,6,3,5,0,3,8,1,0
+Delayed boarding,50,g_03,opportunistic_rule_breaker,0,horizon,,0.8418,21,12,1,0,0,23,0,4
+Delayed boarding,50,g_04,self_preserver,1,boarded,15,0.2,3,4,2,0,1,7,1,0
+Delayed boarding,50,g_05,hesitant_responder,1,boarded,19,0.4123,9,1,5,0,1,11,1,0
+Delayed boarding,50,g_06,ruthless_self_preserver,1,boarded,21,0.2,1,9,4,0,0,3,1,4
+Delayed boarding,50,g_07,authority_follower,0,horizon,,0.945,21,3,12,0,3,22,0,0
+Delayed boarding,50,g_08,threat_reactive_aggressor,0,horizon,,1.0,11,12,5,0,0,14,0,9
+Delayed boarding,50,g_09,cooperative_leader,1,boarded,19,0.2654,2,6,5,0,3,4,1,0
+Baseline,51,g_00,crowd_follower,0,horizon,,0.9368,6,11,5,5,6,13,0,0
+Baseline,51,g_01,family_protector,0,horizon,,0.8921,21,7,5,3,3,22,0,0
+Baseline,51,g_02,opportunistic_rule_breaker,1,boarded,9,0.2,2,4,1,0,0,2,1,1
+Baseline,51,g_03,self_preserver,0,confrontation_escalation,,0.2104,2,1,0,0,0,3,0,0
+Baseline,51,g_04,hesitant_responder,0,horizon,,1.0,5,9,10,0,2,19,0,0
+Baseline,51,g_05,ruthless_self_preserver,0,horizon,,0.7428,20,14,3,0,0,22,0,1
+Baseline,51,g_06,authority_follower,1,boarded,6,0.2,0,2,1,0,0,2,1,0
+Baseline,51,g_07,threat_reactive_aggressor,1,boarded,11,0.2952,5,3,0,0,0,5,1,2
+Baseline,51,g_08,cooperative_leader,1,boarded,11,0.2,2,3,2,0,1,4,1,0
+Baseline,51,g_09,balanced_responder,1,boarded,10,0.3093,4,1,2,0,1,5,1,0
+Fewer seats,51,g_00,crowd_follower,0,horizon,,0.9306,6,11,4,5,5,15,0,0
+Fewer seats,51,g_01,family_protector,0,horizon,,0.8989,24,5,4,3,3,25,0,0
+Fewer seats,51,g_02,opportunistic_rule_breaker,1,boarded,9,0.2,2,4,1,0,0,2,1,1
+Fewer seats,51,g_03,self_preserver,0,confrontation_escalation,,0.2104,2,1,0,0,0,3,0,0
+Fewer seats,51,g_04,hesitant_responder,0,horizon,,0.9994,3,9,10,0,3,18,0,0
+Fewer seats,51,g_05,ruthless_self_preserver,0,horizon,,0.7428,20,14,3,0,1,21,0,1
+Fewer seats,51,g_06,authority_follower,1,boarded,6,0.2,0,2,1,0,0,2,1,0
+Fewer seats,51,g_07,threat_reactive_aggressor,0,horizon,,1.0,17,7,6,0,1,19,0,7
+Fewer seats,51,g_08,cooperative_leader,0,horizon,,0.7714,3,14,9,0,7,10,0,0
+Fewer seats,51,g_09,balanced_responder,1,boarded,10,0.3093,4,1,2,0,1,5,1,0
+More passengers,51,g_00,crowd_follower,0,horizon,,0.928,10,8,5,5,7,15,0,0
+More passengers,51,g_01,family_protector,0,horizon,,0.8945,20,7,2,5,2,24,0,0
+More passengers,51,g_02,opportunistic_rule_breaker,1,boarded,9,0.2,2,4,1,0,0,2,1,1
+More passengers,51,g_03,self_preserver,1,boarded,9,0.2104,4,1,2,0,0,5,1,0
+More passengers,51,g_04,hesitant_responder,0,horizon,,1.0,9,7,9,0,3,21,0,0
+More passengers,51,g_05,ruthless_self_preserver,0,horizon,,0.7427,20,11,6,0,0,21,0,2
+More passengers,51,g_06,authority_follower,1,boarded,6,0.2,0,2,1,0,1,1,1,0
+More passengers,51,g_07,threat_reactive_aggressor,0,confrontation_escalation,,0.2686,2,1,0,0,0,2,0,0
+More passengers,51,g_08,cooperative_leader,0,horizon,,0.7762,4,13,10,0,6,11,0,0
+More passengers,51,g_09,balanced_responder,1,boarded,8,0.3093,2,1,2,0,1,3,1,0
+More passengers,51,g_10,crowd_follower,0,horizon,,1.0,3,18,8,0,3,11,0,0
+More passengers,51,g_11,family_protector,0,horizon,,0.8873,0,9,22,0,6,3,0,0
+More passengers,51,g_12,opportunistic_rule_breaker,0,horizon,,0.9502,8,17,3,0,0,11,0,9
+More passengers,51,g_13,self_preserver,1,boarded,6,0.2428,2,2,1,0,0,2,1,0
+Shorter deadline,51,g_00,crowd_follower,1,boarded,11,0.2253,2,3,1,1,2,3,1,0
+Shorter deadline,51,g_01,family_protector,0,horizon,,0.5158,12,4,4,1,2,14,0,0
+Shorter deadline,51,g_02,opportunistic_rule_breaker,1,boarded,9,0.2,2,4,1,0,0,2,1,1
+Shorter deadline,51,g_03,self_preserver,0,confrontation_escalation,,0.2104,2,1,0,0,0,3,0,0
+Shorter deadline,51,g_04,hesitant_responder,0,horizon,,0.6006,3,3,8,0,2,12,0,0
+Shorter deadline,51,g_05,ruthless_self_preserver,0,horizon,,0.3532,13,8,2,0,1,14,0,0
+Shorter deadline,51,g_06,authority_follower,1,boarded,6,0.2,0,2,1,0,0,2,1,0
+Shorter deadline,51,g_07,threat_reactive_aggressor,1,boarded,11,0.3015,5,3,0,0,0,5,1,2
+Shorter deadline,51,g_08,cooperative_leader,0,horizon,,0.3667,2,7,5,0,5,7,1,0
+Shorter deadline,51,g_09,balanced_responder,1,boarded,10,0.3094,4,1,2,0,1,5,1,0
+Delayed boarding,51,g_00,crowd_follower,1,boarded,15,0.2253,4,3,4,2,0,5,1,0
+Delayed boarding,51,g_01,family_protector,1,boarded,18,0.2605,11,2,1,2,1,11,1,0
+Delayed boarding,51,g_02,opportunistic_rule_breaker,0,horizon,,0.7945,2,21,5,0,1,7,0,6
+Delayed boarding,51,g_03,self_preserver,0,confrontation_escalation,,0.2104,2,1,0,0,0,3,0,0
+Delayed boarding,51,g_04,hesitant_responder,0,horizon,,1.0,3,9,11,0,2,18,0,0
+Delayed boarding,51,g_05,ruthless_self_preserver,0,horizon,,0.7364,21,12,5,0,0,23,0,0
+Delayed boarding,51,g_06,authority_follower,0,horizon,,0.9142,4,12,18,0,1,9,0,0
+Delayed boarding,51,g_07,threat_reactive_aggressor,1,boarded,21,0.2952,9,6,2,0,1,9,1,2
+Delayed boarding,51,g_08,cooperative_leader,1,boarded,16,0.2,2,6,2,0,2,5,1,0
+Delayed boarding,51,g_09,balanced_responder,1,boarded,16,0.3093,4,2,5,0,3,5,1,0
+Baseline,52,g_00,family_protector,1,boarded,8,0.2106,2,0,2,1,1,3,1,0
+Baseline,52,g_01,opportunistic_rule_breaker,0,horizon,,0.9828,17,12,2,1,1,20,0,4
+Baseline,52,g_02,self_preserver,1,boarded,7,0.2,2,1,2,0,1,2,1,0
+Baseline,52,g_03,hesitant_responder,0,horizon,,1.0,16,6,8,0,1,25,0,0
+Baseline,52,g_04,ruthless_self_preserver,1,boarded,7,0.2,1,4,0,0,0,1,1,1
+Baseline,52,g_05,authority_follower,1,boarded,7,0.2,3,0,2,0,1,3,1,0
+Baseline,52,g_06,threat_reactive_aggressor,1,boarded,9,0.2,2,3,0,0,0,4,1,1
+Baseline,52,g_07,cooperative_leader,0,horizon,,0.7343,20,12,5,0,2,21,0,0
+Baseline,52,g_08,balanced_responder,0,horizon,,0.8701,8,11,14,0,5,10,0,0
+Baseline,52,g_09,crowd_follower,0,horizon,,1.0,4,10,19,0,1,10,0,0
+Fewer seats,52,g_00,family_protector,0,horizon,,1.0,14,4,6,7,4,19,0,0
+Fewer seats,52,g_01,opportunistic_rule_breaker,0,horizon,,0.9815,19,10,2,3,2,21,0,2
+Fewer seats,52,g_02,self_preserver,1,boarded,7,0.2,2,1,2,0,1,2,1,0
+Fewer seats,52,g_03,hesitant_responder,0,horizon,,1.0,18,5,7,0,2,26,0,0
+Fewer seats,52,g_04,ruthless_self_preserver,1,boarded,7,0.2,1,4,0,0,0,1,1,1
+Fewer seats,52,g_05,authority_follower,1,boarded,7,0.2,3,0,2,0,1,3,1,0
+Fewer seats,52,g_06,threat_reactive_aggressor,0,horizon,,0.91,2,24,3,0,0,7,0,6
+Fewer seats,52,g_07,cooperative_leader,0,horizon,,0.7304,17,11,4,0,8,17,0,0
+Fewer seats,52,g_08,balanced_responder,0,horizon,,0.8836,7,14,13,0,5,8,0,0
+Fewer seats,52,g_09,crowd_follower,0,horizon,,1.0,7,10,18,0,1,11,0,0
+More passengers,52,g_00,family_protector,0,horizon,,0.9962,12,5,4,7,3,20,1,0
+More passengers,52,g_01,opportunistic_rule_breaker,0,horizon,,0.9785,17,9,4,2,1,21,0,3
+More passengers,52,g_02,self_preserver,1,boarded,7,0.2,2,1,2,0,1,2,1,0
+More passengers,52,g_03,hesitant_responder,0,horizon,,1.0,13,6,8,0,3,23,0,0
+More passengers,52,g_04,ruthless_self_preserver,1,boarded,7,0.2,1,4,0,0,0,1,1,1
+More passengers,52,g_05,authority_follower,1,boarded,7,0.2,3,0,2,0,1,3,1,0
+More passengers,52,g_06,threat_reactive_aggressor,1,boarded,8,0.2,0,4,1,0,0,1,1,1
+More passengers,52,g_07,cooperative_leader,0,horizon,,0.7406,21,11,7,0,0,22,0,0
+More passengers,52,g_08,balanced_responder,0,horizon,,0.8814,4,13,15,0,7,5,0,0
+More passengers,52,g_09,crowd_follower,0,horizon,,1.0,6,10,17,0,1,12,0,0
+More passengers,52,g_10,family_protector,0,horizon,,0.8722,3,14,16,0,5,5,0,0
+More passengers,52,g_11,opportunistic_rule_breaker,0,horizon,,0.8915,0,24,2,0,5,2,0,7
+More passengers,52,g_12,self_preserver,0,horizon,,0.8432,2,23,10,0,1,6,0,0
+More passengers,52,g_13,hesitant_responder,1,boarded,7,0.2729,2,1,2,0,1,2,1,0
+Shorter deadline,52,g_00,family_protector,1,boarded,8,0.2106,2,0,2,1,1,3,1,0
+Shorter deadline,52,g_01,opportunistic_rule_breaker,0,horizon,,0.562,11,5,2,1,0,15,0,2
+Shorter deadline,52,g_02,self_preserver,1,boarded,7,0.2,2,1,2,0,1,2,1,0
+Shorter deadline,52,g_03,hesitant_responder,0,horizon,,0.6906,11,1,7,0,1,16,0,0
+Shorter deadline,52,g_04,ruthless_self_preserver,1,boarded,7,0.2,1,4,0,0,0,1,1,1
+Shorter deadline,52,g_05,authority_follower,1,boarded,7,0.2,3,0,2,0,1,3,1,0
+Shorter deadline,52,g_06,threat_reactive_aggressor,1,boarded,9,0.2,2,3,0,0,0,4,1,1
+Shorter deadline,52,g_07,cooperative_leader,0,horizon,,0.345,11,6,4,0,3,12,0,0
+Shorter deadline,52,g_08,balanced_responder,0,horizon,,0.4617,6,5,7,0,5,8,0,0
+Shorter deadline,52,g_09,crowd_follower,0,horizon,,0.6286,4,8,10,0,2,5,0,0
+Delayed boarding,52,g_00,family_protector,0,horizon,,0.976,10,5,9,10,5,11,0,0
+Delayed boarding,52,g_01,opportunistic_rule_breaker,0,horizon,,0.9885,20,8,1,4,1,25,0,1
+Delayed boarding,52,g_02,self_preserver,1,boarded,16,0.2,2,3,8,0,1,3,1,0
+Delayed boarding,52,g_03,hesitant_responder,0,horizon,,1.0,18,6,9,0,1,24,0,0
+Delayed boarding,52,g_04,ruthless_self_preserver,1,boarded,19,0.2,1,15,0,0,0,2,1,1
+Delayed boarding,52,g_05,authority_follower,1,boarded,16,0.2,7,1,5,0,2,7,1,0
+Delayed boarding,52,g_06,threat_reactive_aggressor,0,horizon,,0.9178,2,22,5,0,0,6,0,7
+Delayed boarding,52,g_07,cooperative_leader,1,boarded,15,0.2,8,4,1,0,1,8,1,0
+Delayed boarding,52,g_08,balanced_responder,0,horizon,,0.8836,8,13,13,0,3,11,0,0
+Delayed boarding,52,g_09,crowd_follower,1,boarded,17,0.3152,4,4,6,0,1,5,1,0
+Baseline,53,g_00,opportunistic_rule_breaker,0,horizon,,0.8898,10,8,2,6,1,22,0,1
+Baseline,53,g_01,self_preserver,0,horizon,,0.8376,21,8,2,3,1,26,0,0
+Baseline,53,g_02,hesitant_responder,1,boarded,14,0.4042,2,1,2,0,4,6,1,0
+Baseline,53,g_03,ruthless_self_preserver,1,boarded,12,0.3109,6,2,1,0,0,6,1,2
+Baseline,53,g_04,authority_follower,1,boarded,15,0.2314,5,2,4,0,3,5,1,0
+Baseline,53,g_05,threat_reactive_aggressor,0,horizon,,1.0,14,9,2,0,1,19,0,9
+Baseline,53,g_06,cooperative_leader,1,boarded,9,0.2,2,2,3,0,0,3,1,0
+Baseline,53,g_07,balanced_responder,0,horizon,,0.7769,20,4,10,0,3,23,0,0
+Baseline,53,g_08,crowd_follower,0,horizon,,0.7895,6,10,15,0,6,9,0,0
+Baseline,53,g_09,family_protector,1,boarded,9,0.2233,2,2,3,0,1,2,1,0
+Fewer seats,53,g_00,opportunistic_rule_breaker,0,horizon,,0.8929,12,8,3,5,1,22,0,1
+Fewer seats,53,g_01,self_preserver,0,horizon,,0.8327,21,8,2,3,1,26,0,0
+Fewer seats,53,g_02,hesitant_responder,0,horizon,,1.0,2,8,13,0,6,13,0,0
+Fewer seats,53,g_03,ruthless_self_preserver,1,boarded,12,0.3109,6,2,1,0,0,6,1,2
+Fewer seats,53,g_04,authority_follower,0,horizon,,0.9884,7,8,14,0,5,13,0,0
+Fewer seats,53,g_05,threat_reactive_aggressor,0,horizon,,1.0,14,8,2,0,1,20,0,9
+Fewer seats,53,g_06,cooperative_leader,1,boarded,9,0.2,2,2,3,0,0,3,1,0
+Fewer seats,53,g_07,balanced_responder,0,horizon,,0.7769,20,4,10,0,3,23,0,0
+Fewer seats,53,g_08,crowd_follower,0,horizon,,0.7924,4,9,20,0,3,8,0,0
+Fewer seats,53,g_09,family_protector,1,boarded,9,0.2233,2,2,3,0,1,2,1,0
+More passengers,53,g_00,opportunistic_rule_breaker,0,horizon,,0.8898,10,9,3,5,2,20,0,1
+More passengers,53,g_01,self_preserver,0,horizon,,0.8165,20,9,2,3,2,24,0,0
+More passengers,53,g_02,hesitant_responder,0,horizon,,1.0,6,7,11,0,5,17,0,0
+More passengers,53,g_03,ruthless_self_preserver,0,horizon,,0.9008,19,12,3,0,0,19,0,6
+More passengers,53,g_04,authority_follower,0,horizon,,0.999,7,9,17,0,4,10,0,0
+More passengers,53,g_05,threat_reactive_aggressor,0,horizon,,1.0,13,8,1,0,1,19,0,11
+More passengers,53,g_06,cooperative_leader,0,horizon,,0.7666,8,14,13,0,3,10,0,0
+More passengers,53,g_07,balanced_responder,1,boarded,10,0.2,5,0,3,0,1,5,1,0
+More passengers,53,g_08,crowd_follower,0,horizon,,0.7891,4,8,19,0,5,8,0,0
+More passengers,53,g_09,family_protector,1,boarded,9,0.2233,2,2,3,0,1,2,1,0
+More passengers,53,g_10,opportunistic_rule_breaker,1,boarded,9,0.2,3,3,1,0,0,3,1,1
+More passengers,53,g_11,self_preserver,1,boarded,7,0.2,0,3,2,0,0,1,1,0
+More passengers,53,g_12,hesitant_responder,0,horizon,,0.9431,8,6,8,0,7,19,0,0
+More passengers,53,g_13,ruthless_self_preserver,1,boarded,6,0.2556,2,3,0,0,0,2,1,0
+Shorter deadline,53,g_00,opportunistic_rule_breaker,0,horizon,,0.5575,6,3,0,3,2,16,0,1
+Shorter deadline,53,g_01,self_preserver,0,horizon,,0.5297,14,3,2,3,1,16,0,0
+Shorter deadline,53,g_02,hesitant_responder,1,boarded,14,0.4159,2,1,2,0,4,6,1,0
+Shorter deadline,53,g_03,ruthless_self_preserver,1,boarded,12,0.311,6,2,1,0,0,6,1,2
+Shorter deadline,53,g_04,authority_follower,1,boarded,15,0.248,5,2,4,0,3,5,1,0
+Shorter deadline,53,g_05,threat_reactive_aggressor,0,horizon,,0.6388,9,5,2,0,1,12,0,5
+Shorter deadline,53,g_06,cooperative_leader,1,boarded,9,0.2,2,2,3,0,0,3,1,0
+Shorter deadline,53,g_07,balanced_responder,0,horizon,,0.3748,13,3,5,0,2,15,0,0
+Shorter deadline,53,g_08,crowd_follower,0,horizon,,0.4122,6,6,8,0,2,9,0,0
+Shorter deadline,53,g_09,family_protector,1,boarded,9,0.2233,2,2,3,0,1,2,1,0
+Delayed boarding,53,g_00,opportunistic_rule_breaker,0,horizon,,0.893,10,7,2,5,1,24,0,1
+Delayed boarding,53,g_01,self_preserver,0,horizon,,0.8165,20,9,2,3,2,24,0,0
+Delayed boarding,53,g_02,hesitant_responder,0,horizon,,1.0,4,8,11,0,7,14,0,0
+Delayed boarding,53,g_03,ruthless_self_preserver,1,boarded,16,0.3109,8,3,2,0,0,8,1,2
+Delayed boarding,53,g_04,authority_follower,1,boarded,15,0.2314,5,2,4,0,3,5,1,0
+Delayed boarding,53,g_05,threat_reactive_aggressor,1,boarded,15,0.2956,5,2,2,0,2,5,1,3
+Delayed boarding,53,g_06,cooperative_leader,1,boarded,17,0.2,2,6,5,0,2,3,1,0
+Delayed boarding,53,g_07,balanced_responder,0,horizon,,0.7805,19,4,10,0,3,23,0,0
+Delayed boarding,53,g_08,crowd_follower,0,horizon,,0.7953,6,4,22,0,4,9,1,0
+Delayed boarding,53,g_09,family_protector,1,boarded,15,0.2233,2,5,4,0,2,3,1,0
+Baseline,54,g_00,self_preserver,0,horizon,,0.8974,13,14,5,4,2,15,0,0
+Baseline,54,g_01,hesitant_responder,0,horizon,,1.0,20,3,9,2,1,25,0,0
+Baseline,54,g_02,ruthless_self_preserver,1,boarded,7,0.2,2,1,2,0,0,3,1,0
+Baseline,54,g_03,authority_follower,1,boarded,9,0.2691,5,1,2,0,0,5,1,0
+Baseline,54,g_04,threat_reactive_aggressor,0,horizon,,1.0,5,14,2,0,2,8,0,14
+Baseline,54,g_05,cooperative_leader,1,boarded,8,0.2,5,1,1,0,0,5,1,0
+Baseline,54,g_06,balanced_responder,0,horizon,,0.8528,2,17,10,0,6,7,0,0
+Baseline,54,g_07,crowd_follower,0,horizon,,0.9609,23,3,9,0,2,26,0,0
+Baseline,54,g_08,family_protector,1,boarded,12,0.2,4,3,0,0,2,6,1,0
+Baseline,54,g_09,opportunistic_rule_breaker,1,boarded,7,0.2651,2,2,1,0,0,3,1,0
+Fewer seats,54,g_00,self_preserver,0,horizon,,0.8909,8,15,7,6,2,10,0,0
+Fewer seats,54,g_01,hesitant_responder,0,horizon,,1.0,16,1,6,4,1,28,0,0
+Fewer seats,54,g_02,ruthless_self_preserver,1,boarded,7,0.2,2,1,2,0,0,3,1,0
+Fewer seats,54,g_03,authority_follower,0,horizon,,0.9107,21,3,12,0,1,24,0,0
+Fewer seats,54,g_04,threat_reactive_aggressor,0,horizon,,1.0,7,10,3,0,2,11,0,14
+Fewer seats,54,g_05,cooperative_leader,1,boarded,8,0.2,5,1,1,0,0,5,1,0
+Fewer seats,54,g_06,balanced_responder,0,horizon,,0.8661,4,10,13,0,8,9,0,0
+Fewer seats,54,g_07,crowd_follower,0,horizon,,0.963,22,3,10,0,3,24,0,0
+Fewer seats,54,g_08,family_protector,0,horizon,,0.7924,8,7,13,0,5,15,0,0
+Fewer seats,54,g_09,opportunistic_rule_breaker,1,boarded,7,0.2651,2,2,1,0,0,3,1,0
+More passengers,54,g_00,self_preserver,1,boarded,8,0.2118,2,2,2,0,0,3,1,0
+More passengers,54,g_01,hesitant_responder,0,horizon,,1.0,19,4,6,2,0,28,0,0
+More passengers,54,g_02,ruthless_self_preserver,1,boarded,7,0.2,2,1,2,0,0,3,1,0
+More passengers,54,g_03,authority_follower,0,confrontation_escalation,,0.2691,10,3,4,0,1,12,0,0
+More passengers,54,g_04,threat_reactive_aggressor,0,horizon,,1.0,3,13,1,0,3,7,0,16
+More passengers,54,g_05,cooperative_leader,0,horizon,,0.8429,20,8,7,0,1,24,0,0
+More passengers,54,g_06,balanced_responder,1,boarded,6,0.2,0,2,1,0,1,1,1,0
+More passengers,54,g_07,crowd_follower,0,horizon,,0.9521,19,4,9,0,3,24,0,0
+More passengers,54,g_08,family_protector,0,horizon,,0.7966,6,6,17,0,4,13,0,0
+More passengers,54,g_09,opportunistic_rule_breaker,1,boarded,7,0.2651,2,2,1,0,0,3,1,0
+More passengers,54,g_10,self_preserver,1,boarded,7,0.2,3,0,2,0,1,3,1,0
+More passengers,54,g_11,hesitant_responder,0,horizon,,0.9885,2,8,21,0,3,8,0,0
+More passengers,54,g_12,ruthless_self_preserver,0,horizon,,0.8123,4,17,6,0,2,9,0,6
+More passengers,54,g_13,authority_follower,0,horizon,,0.8036,4,7,17,0,5,11,0,0
+Shorter deadline,54,g_00,self_preserver,0,horizon,,0.6527,9,6,3,4,1,11,0,0
+Shorter deadline,54,g_01,hesitant_responder,0,horizon,,0.704,13,1,4,4,0,16,0,0
+Shorter deadline,54,g_02,ruthless_self_preserver,1,boarded,7,0.2,2,1,2,0,0,3,1,0
+Shorter deadline,54,g_03,authority_follower,1,boarded,9,0.2691,5,1,2,0,0,5,1,0
+Shorter deadline,54,g_04,threat_reactive_aggressor,0,horizon,,0.6312,7,6,2,0,1,8,0,8
+Shorter deadline,54,g_05,cooperative_leader,1,boarded,8,0.2,5,1,1,0,0,5,1,0
+Shorter deadline,54,g_06,balanced_responder,0,horizon,,0.4613,3,7,9,0,5,4,0,0
+Shorter deadline,54,g_07,crowd_follower,0,horizon,,0.5551,14,2,6,0,2,15,0,0
+Shorter deadline,54,g_08,family_protector,1,boarded,12,0.2,4,3,0,0,2,6,1,0
+Shorter deadline,54,g_09,opportunistic_rule_breaker,1,boarded,7,0.2651,2,2,1,0,0,3,1,0
+Delayed boarding,54,g_00,self_preserver,0,horizon,,0.8969,10,15,7,3,1,14,0,0
+Delayed boarding,54,g_01,hesitant_responder,0,horizon,,1.0,19,2,9,2,2,25,0,0
+Delayed boarding,54,g_02,ruthless_self_preserver,1,boarded,19,0.2,2,6,7,0,1,3,1,1
+Delayed boarding,54,g_03,authority_follower,0,horizon,,0.9228,20,6,11,0,1,22,0,0
+Delayed boarding,54,g_04,threat_reactive_aggressor,1,boarded,17,0.3087,3,5,1,0,1,4,1,5
+Delayed boarding,54,g_05,cooperative_leader,0,horizon,,0.8563,20,7,9,0,1,23,0,0
+Delayed boarding,54,g_06,balanced_responder,1,boarded,21,0.2,2,5,10,0,2,3,1,0
+Delayed boarding,54,g_07,crowd_follower,0,horizon,,0.9658,20,4,10,0,3,23,0,0
+Delayed boarding,54,g_08,family_protector,1,boarded,19,0.2,6,3,4,0,1,10,1,0
+Delayed boarding,54,g_09,opportunistic_rule_breaker,1,boarded,15,0.2651,2,5,2,0,1,3,1,3
+Baseline,55,g_00,hesitant_responder,1,boarded,8,0.2866,2,3,1,1,0,2,1,0
+Baseline,55,g_01,ruthless_self_preserver,1,boarded,11,0.2271,5,2,0,1,0,5,1,2
+Baseline,55,g_02,authority_follower,1,boarded,10,0.2371,2,0,5,0,2,2,1,0
+Baseline,55,g_03,threat_reactive_aggressor,0,horizon,,1.0,20,8,6,0,1,22,0,3
+Baseline,55,g_04,cooperative_leader,1,boarded,6,0.2,1,2,2,0,0,1,1,0
+Baseline,55,g_05,balanced_responder,0,horizon,,1.0,19,8,5,0,5,22,0,0
+Baseline,55,g_06,crowd_follower,0,horizon,,0.9898,10,7,15,0,5,13,0,0
+Baseline,55,g_07,family_protector,0,horizon,,0.8843,19,14,2,0,3,21,0,0
+Baseline,55,g_08,opportunistic_rule_breaker,0,horizon,,0.8528,10,14,1,0,4,15,0,6
+Baseline,55,g_09,self_preserver,1,boarded,6,0.2573,2,1,2,0,0,2,1,0
+Fewer seats,55,g_00,hesitant_responder,1,boarded,8,0.2866,2,3,1,1,0,2,1,0
+Fewer seats,55,g_01,ruthless_self_preserver,0,horizon,,0.7955,17,13,1,1,2,18,0,5
+Fewer seats,55,g_02,authority_follower,0,horizon,,0.9275,2,9,21,0,7,3,0,0
+Fewer seats,55,g_03,threat_reactive_aggressor,0,horizon,,1.0,18,8,6,0,1,21,0,4
+Fewer seats,55,g_04,cooperative_leader,1,boarded,6,0.2,1,2,2,0,0,1,1,0
+Fewer seats,55,g_05,balanced_responder,0,horizon,,1.0,19,8,4,0,6,22,0,0
+Fewer seats,55,g_06,crowd_follower,0,horizon,,1.0,6,9,19,0,3,9,0,0
+Fewer seats,55,g_07,family_protector,0,horizon,,0.9063,22,13,2,0,1,24,0,0
+Fewer seats,55,g_08,opportunistic_rule_breaker,0,horizon,,0.8482,11,14,2,0,3,16,0,5
+Fewer seats,55,g_09,self_preserver,1,boarded,6,0.2573,2,1,2,0,0,2,1,0
+More passengers,55,g_00,hesitant_responder,0,horizon,,1.0,6,13,9,3,2,13,0,0
+More passengers,55,g_01,ruthless_self_preserver,0,horizon,,0.8043,21,9,1,2,1,24,0,3
+More passengers,55,g_02,authority_follower,0,horizon,,0.9308,3,8,23,0,5,4,0,0
+More passengers,55,g_03,threat_reactive_aggressor,0,horizon,,0.9956,21,7,5,0,1,23,0,4
+More passengers,55,g_04,cooperative_leader,1,boarded,6,0.2,1,2,2,0,0,1,1,0
+More passengers,55,g_05,balanced_responder,0,horizon,,1.0,21,9,4,0,4,23,0,0
+More passengers,55,g_06,crowd_follower,1,boarded,7,0.2,0,1,2,0,2,1,1,0
+More passengers,55,g_07,family_protector,0,horizon,,0.8936,20,13,3,0,2,22,0,0
+More passengers,55,g_08,opportunistic_rule_breaker,1,boarded,7,0.2,2,2,1,0,0,2,1,1
+More passengers,55,g_09,self_preserver,1,boarded,6,0.2573,2,1,2,0,0,2,1,0
+More passengers,55,g_10,hesitant_responder,0,horizon,,1.0,4,7,17,0,4,12,0,0
+More passengers,55,g_11,ruthless_self_preserver,0,horizon,,0.8148,6,18,4,0,4,6,0,8
+More passengers,55,g_12,authority_follower,1,boarded,6,0.2408,2,0,3,0,0,2,1,0
+More passengers,55,g_13,threat_reactive_aggressor,0,horizon,,1.0,10,12,3,0,2,15,0,8
+Shorter deadline,55,g_00,hesitant_responder,1,boarded,8,0.2873,2,3,1,1,0,2,1,0
+Shorter deadline,55,g_01,ruthless_self_preserver,1,boarded,11,0.2271,5,2,0,1,0,5,1,2
+Shorter deadline,55,g_02,authority_follower,1,boarded,10,0.2373,2,0,5,0,2,2,1,0
+Shorter deadline,55,g_03,threat_reactive_aggressor,0,horizon,,0.6371,12,6,3,0,2,12,0,2
+Shorter deadline,55,g_04,cooperative_leader,1,boarded,6,0.2,1,2,2,0,0,1,1,0
+Shorter deadline,55,g_05,balanced_responder,0,horizon,,0.5877,11,4,3,0,5,13,0,0
+Shorter deadline,55,g_06,crowd_follower,0,horizon,,0.6102,6,5,7,0,4,9,0,0
+Shorter deadline,55,g_07,family_protector,0,horizon,,0.5035,13,8,1,0,2,14,0,0
+Shorter deadline,55,g_08,opportunistic_rule_breaker,0,horizon,,0.4369,8,6,1,0,4,11,0,3
+Shorter deadline,55,g_09,self_preserver,1,boarded,6,0.2573,2,1,2,0,0,2,1,0
+Delayed boarding,55,g_00,hesitant_responder,0,horizon,,1.0,6,17,7,2,3,11,0,0
+Delayed boarding,55,g_01,ruthless_self_preserver,1,boarded,16,0.2271,7,4,0,1,1,7,1,2
+Delayed boarding,55,g_02,authority_follower,0,horizon,,0.9136,5,7,23,0,4,5,1,0
+Delayed boarding,55,g_03,threat_reactive_aggressor,0,horizon,,1.0,19,7,6,0,1,21,0,5
+Delayed boarding,55,g_04,cooperative_leader,1,boarded,15,0.2,1,3,7,0,3,1,1,0
+Delayed boarding,55,g_05,balanced_responder,1,boarded,15,0.2549,5,2,2,0,4,6,1,0
+Delayed boarding,55,g_06,crowd_follower,1,boarded,16,0.2297,3,1,8,0,2,4,1,0
+Delayed boarding,55,g_07,family_protector,0,horizon,,0.8917,19,12,4,0,1,23,0,0
+Delayed boarding,55,g_08,opportunistic_rule_breaker,0,horizon,,0.846,11,12,5,0,3,15,0,5
+Delayed boarding,55,g_09,self_preserver,1,boarded,18,0.2573,4,4,5,0,2,6,1,0
+Baseline,56,g_00,ruthless_self_preserver,1,boarded,9,0.2413,2,3,1,1,0,2,1,1
+Baseline,56,g_01,authority_follower,0,horizon,,0.7807,21,6,11,0,1,22,0,0
+Baseline,56,g_02,threat_reactive_aggressor,0,horizon,,1.0,6,15,5,0,1,9,0,10
+Baseline,56,g_03,cooperative_leader,1,boarded,8,0.2463,4,3,0,0,0,4,1,0
+Baseline,56,g_04,balanced_responder,1,boarded,9,0.2,3,1,3,0,0,4,1,0
+Baseline,56,g_05,crowd_follower,0,horizon,,1.0,17,9,6,0,3,21,1,0
+Baseline,56,g_06,family_protector,1,boarded,7,0.2,0,3,2,0,1,0,1,0
+Baseline,56,g_07,opportunistic_rule_breaker,0,horizon,,0.8519,19,10,2,0,4,23,0,1
+Baseline,56,g_08,self_preserver,0,confrontation_escalation,,0.6279,2,12,11,0,5,7,0,0
+Baseline,56,g_09,hesitant_responder,1,boarded,11,0.37,2,2,3,0,1,4,1,0
+Fewer seats,56,g_00,ruthless_self_preserver,1,boarded,9,0.2413,2,3,1,1,0,2,1,1
+Fewer seats,56,g_01,authority_follower,0,horizon,,0.7892,19,5,12,0,1,22,0,0
+Fewer seats,56,g_02,threat_reactive_aggressor,0,horizon,,1.0,4,18,5,0,1,7,0,9
+Fewer seats,56,g_03,cooperative_leader,1,boarded,8,0.2463,4,3,0,0,0,4,1,0
+Fewer seats,56,g_04,balanced_responder,0,confrontation_escalation,,0.3072,3,7,11,0,2,5,1,0
+Fewer seats,56,g_05,crowd_follower,0,horizon,,1.0,16,10,6,0,4,20,0,0
+Fewer seats,56,g_06,family_protector,1,boarded,7,0.2,0,3,2,0,1,0,1,0
+Fewer seats,56,g_07,opportunistic_rule_breaker,0,horizon,,0.8471,16,9,2,0,4,23,0,2
+Fewer seats,56,g_08,self_preserver,0,horizon,,0.7606,2,17,11,0,5,7,0,0
+Fewer seats,56,g_09,hesitant_responder,0,horizon,,1.0,5,10,12,0,6,12,0,0
+More passengers,56,g_00,ruthless_self_preserver,0,horizon,,0.9571,8,11,5,3,1,14,0,6
+More passengers,56,g_01,authority_follower,0,horizon,,0.8224,21,3,10,4,0,23,0,0
+More passengers,56,g_02,threat_reactive_aggressor,0,horizon,,0.9991,6,16,5,0,1,8,0,10
+More passengers,56,g_03,cooperative_leader,0,horizon,,0.8469,21,13,5,0,1,21,0,0
+More passengers,56,g_04,balanced_responder,1,boarded,9,0.2,3,1,3,0,0,4,1,0
+More passengers,56,g_05,crowd_follower,0,horizon,,1.0,16,10,5,0,4,20,1,0
+More passengers,56,g_06,family_protector,1,boarded,7,0.2,0,3,2,0,1,0,1,0
+More passengers,56,g_07,opportunistic_rule_breaker,1,boarded,12,0.2,5,2,1,0,1,7,1,0
+More passengers,56,g_08,self_preserver,0,confrontation_escalation,,0.2,1,0,1,0,1,2,0,0
+More passengers,56,g_09,hesitant_responder,0,horizon,,1.0,14,8,7,0,2,22,1,0
+More passengers,56,g_10,ruthless_self_preserver,1,boarded,11,0.2,1,6,0,0,0,2,1,2
+More passengers,56,g_11,authority_follower,1,boarded,11,0.2417,2,1,4,0,1,4,1,0
+More passengers,56,g_12,threat_reactive_aggressor,0,confrontation_escalation,,0.2724,2,6,0,0,2,4,0,4
+More passengers,56,g_13,cooperative_leader,0,horizon,,0.7594,2,16,5,0,9,10,0,0
+Shorter deadline,56,g_00,ruthless_self_preserver,1,boarded,9,0.2432,2,3,1,1,0,2,1,1
+Shorter deadline,56,g_01,authority_follower,0,horizon,,0.3916,12,2,8,0,2,13,0,0
+Shorter deadline,56,g_02,threat_reactive_aggressor,0,horizon,,0.618,6,11,4,0,0,6,0,4
+Shorter deadline,56,g_03,cooperative_leader,1,boarded,8,0.2463,4,3,0,0,0,4,1,0
+Shorter deadline,56,g_04,balanced_responder,1,boarded,9,0.2,3,1,3,0,0,4,1,0
+Shorter deadline,56,g_05,crowd_follower,1,boarded,11,0.2367,5,1,3,0,0,6,1,0
+Shorter deadline,56,g_06,family_protector,1,boarded,7,0.2,0,3,2,0,1,0,1,0
+Shorter deadline,56,g_07,opportunistic_rule_breaker,0,horizon,,0.4722,9,5,2,0,4,13,0,1
+Shorter deadline,56,g_08,self_preserver,0,horizon,,0.37,4,7,8,0,3,7,0,0
+Shorter deadline,56,g_09,hesitant_responder,0,horizon,,0.6237,6,4,7,0,2,11,1,0
+Delayed boarding,56,g_00,ruthless_self_preserver,1,boarded,18,0.2413,4,6,3,2,0,4,1,2
+Delayed boarding,56,g_01,authority_follower,0,horizon,,0.7892,18,5,12,0,2,21,0,0
+Delayed boarding,56,g_02,threat_reactive_aggressor,1,boarded,15,0.2753,4,7,2,0,0,5,1,0
+Delayed boarding,56,g_03,cooperative_leader,0,horizon,,0.8471,18,15,3,0,1,20,1,0
+Delayed boarding,56,g_04,balanced_responder,0,horizon,,0.8981,3,15,16,0,2,7,0,0
+Delayed boarding,56,g_05,crowd_follower,0,horizon,,1.0,17,10,6,0,2,22,0,0
+Delayed boarding,56,g_06,family_protector,0,horizon,,0.7999,0,11,17,0,6,5,1,0
+Delayed boarding,56,g_07,opportunistic_rule_breaker,1,boarded,18,0.2,7,4,1,0,1,10,1,1
+Delayed boarding,56,g_08,self_preserver,1,boarded,18,0.2,2,5,6,0,2,4,1,0
+Delayed boarding,56,g_09,hesitant_responder,1,boarded,17,0.37,2,3,6,0,3,4,1,0
+Baseline,57,g_00,authority_follower,0,horizon,,0.8454,12,10,13,1,2,14,0,0
+Baseline,57,g_01,threat_reactive_aggressor,0,horizon,,1.0,16,9,1,1,1,21,0,7
+Baseline,57,g_02,cooperative_leader,0,horizon,,0.878,5,17,6,0,5,12,0,0
+Baseline,57,g_03,balanced_responder,1,boarded,9,0.2657,4,2,1,0,1,4,1,0
+Baseline,57,g_04,crowd_follower,1,boarded,6,0.226,1,1,1,0,1,2,1,0
+Baseline,57,g_05,family_protector,1,boarded,9,0.2,3,0,2,0,3,3,1,0
+Baseline,57,g_06,opportunistic_rule_breaker,0,horizon,,0.8269,4,18,4,0,2,6,0,10
+Baseline,57,g_07,self_preserver,0,horizon,,0.8354,26,8,5,0,1,26,0,0
+Baseline,57,g_08,hesitant_responder,1,boarded,9,0.244,2,4,1,0,1,2,1,0
+Baseline,57,g_09,ruthless_self_preserver,1,boarded,10,0.2127,4,2,1,0,1,4,1,1
+Fewer seats,57,g_00,authority_follower,0,horizon,,0.8451,8,8,18,1,2,11,0,0
+Fewer seats,57,g_01,threat_reactive_aggressor,0,horizon,,1.0,18,11,1,0,1,21,0,6
+Fewer seats,57,g_02,cooperative_leader,0,horizon,,0.878,8,15,6,0,4,15,0,0
+Fewer seats,57,g_03,balanced_responder,1,boarded,9,0.2657,4,2,1,0,1,4,1,0
+Fewer seats,57,g_04,crowd_follower,1,boarded,6,0.226,1,1,1,0,1,2,1,0
+Fewer seats,57,g_05,family_protector,1,boarded,9,0.2,3,0,2,0,3,3,1,0
+Fewer seats,57,g_06,opportunistic_rule_breaker,0,horizon,,0.8319,7,15,5,0,2,7,0,11
+Fewer seats,57,g_07,self_preserver,0,horizon,,0.8124,21,10,9,0,0,21,0,0
+Fewer seats,57,g_08,hesitant_responder,0,confrontation_escalation,,0.9432,4,11,13,0,2,12,1,0
+Fewer seats,57,g_09,ruthless_self_preserver,0,horizon,,0.7408,15,13,2,0,3,16,0,6
+More passengers,57,g_00,authority_follower,0,horizon,,0.8456,7,11,15,2,1,11,0,0
+More passengers,57,g_01,threat_reactive_aggressor,0,horizon,,1.0,21,9,0,0,1,22,0,8
+More passengers,57,g_02,cooperative_leader,1,boarded,7,0.2082,2,3,0,0,0,3,1,0
+More passengers,57,g_03,balanced_responder,0,horizon,,0.9132,18,8,7,0,5,19,1,0
+More passengers,57,g_04,crowd_follower,1,boarded,6,0.226,1,1,1,0,1,2,1,0
+More passengers,57,g_05,family_protector,0,horizon,,0.8078,20,8,6,0,5,21,0,0
+More passengers,57,g_06,opportunistic_rule_breaker,0,horizon,,0.8218,10,14,2,0,3,12,0,9
+More passengers,57,g_07,self_preserver,0,horizon,,0.8184,20,9,8,0,2,21,0,0
+More passengers,57,g_08,hesitant_responder,1,boarded,9,0.244,2,4,1,0,0,3,1,0
+More passengers,57,g_09,ruthless_self_preserver,1,boarded,10,0.2127,2,4,1,0,1,2,1,1
+More passengers,57,g_10,authority_follower,1,boarded,6,0.2084,1,1,3,0,0,1,1,0
+More passengers,57,g_11,threat_reactive_aggressor,0,horizon,,1.0,10,13,4,0,2,12,0,9
+More passengers,57,g_12,cooperative_leader,0,horizon,,0.711,4,8,18,0,8,6,0,0
+More passengers,57,g_13,balanced_responder,0,horizon,,1.0,7,7,12,0,5,16,0,0
+Shorter deadline,57,g_00,authority_follower,0,horizon,,0.4787,9,2,11,1,0,11,0,0
+Shorter deadline,57,g_01,threat_reactive_aggressor,0,horizon,,0.683,11,5,1,0,2,13,0,4
+Shorter deadline,57,g_02,cooperative_leader,0,horizon,,0.5055,4,11,3,0,4,7,0,0
+Shorter deadline,57,g_03,balanced_responder,1,boarded,9,0.2657,4,2,1,0,1,4,1,0
+Shorter deadline,57,g_04,crowd_follower,1,boarded,6,0.2267,1,1,1,0,1,2,1,0
+Shorter deadline,57,g_05,family_protector,1,boarded,9,0.2,3,0,2,0,3,3,1,0
+Shorter deadline,57,g_06,opportunistic_rule_breaker,0,horizon,,0.4492,8,8,3,0,0,8,0,6
+Shorter deadline,57,g_07,self_preserver,0,horizon,,0.4508,13,5,6,0,1,13,0,0
+Shorter deadline,57,g_08,hesitant_responder,1,boarded,9,0.2447,2,4,1,0,1,2,1,0
+Shorter deadline,57,g_09,ruthless_self_preserver,1,boarded,10,0.2127,4,2,1,0,1,4,1,1
+Delayed boarding,57,g_00,authority_follower,0,horizon,,0.8383,8,10,16,1,0,12,1,0
+Delayed boarding,57,g_01,threat_reactive_aggressor,1,boarded,16,0.4524,6,4,1,0,1,8,1,1
+Delayed boarding,57,g_02,cooperative_leader,0,horizon,,0.8754,10,13,6,0,5,16,0,0
+Delayed boarding,57,g_03,balanced_responder,0,horizon,,0.9027,16,7,9,0,7,17,0,0
+Delayed boarding,57,g_04,crowd_follower,1,boarded,16,0.226,1,4,7,0,2,2,1,0
+Delayed boarding,57,g_05,family_protector,1,boarded,21,0.2,9,3,3,0,5,9,1,0
+Delayed boarding,57,g_06,opportunistic_rule_breaker,1,boarded,16,0.2,3,7,2,0,1,3,1,2
+Delayed boarding,57,g_07,self_preserver,0,horizon,,0.8235,20,11,6,0,1,22,0,0
+Delayed boarding,57,g_08,hesitant_responder,1,boarded,16,0.244,2,7,4,0,1,3,1,0
+Delayed boarding,57,g_09,ruthless_self_preserver,0,horizon,,0.7561,10,15,3,0,2,12,0,8
+Baseline,58,g_00,threat_reactive_aggressor,0,horizon,,1.0,8,16,1,5,1,9,0,8
+Baseline,58,g_01,cooperative_leader,0,horizon,,0.7922,24,6,5,3,1,25,0,0
+Baseline,58,g_02,balanced_responder,0,horizon,,1.0,8,9,12,0,2,17,0,0
+Baseline,58,g_03,crowd_follower,0,horizon,,0.9809,20,3,11,0,2,24,0,0
+Baseline,58,g_04,family_protector,1,boarded,6,0.2,1,1,3,0,0,1,1,0
+Baseline,58,g_05,opportunistic_rule_breaker,1,boarded,6,0.2,3,2,0,0,0,3,1,0
+Baseline,58,g_06,self_preserver,1,boarded,6,0.2,0,4,1,0,0,0,1,0
+Baseline,58,g_07,hesitant_responder,0,horizon,,1.0,14,2,6,0,4,28,0,0
+Baseline,58,g_08,ruthless_self_preserver,1,boarded,6,0.2,2,2,1,0,0,2,1,0
+Baseline,58,g_09,authority_follower,1,boarded,8,0.2489,2,0,5,0,0,2,1,0
+Fewer seats,58,g_00,threat_reactive_aggressor,0,horizon,,1.0,4,13,6,2,1,5,0,13
+Fewer seats,58,g_01,cooperative_leader,0,horizon,,0.7989,22,6,8,2,2,22,0,0
+Fewer seats,58,g_02,balanced_responder,0,horizon,,1.0,6,8,12,0,6,14,0,0
+Fewer seats,58,g_03,crowd_follower,0,horizon,,1.0,21,0,14,0,1,25,0,0
+Fewer seats,58,g_04,family_protector,0,horizon,,0.7251,5,14,13,0,1,11,1,0
+Fewer seats,58,g_05,opportunistic_rule_breaker,1,boarded,6,0.2,3,2,0,0,0,3,1,0
+Fewer seats,58,g_06,self_preserver,1,boarded,6,0.2,0,4,1,0,0,0,1,0
+Fewer seats,58,g_07,hesitant_responder,0,horizon,,1.0,14,2,8,0,6,24,0,0
+Fewer seats,58,g_08,ruthless_self_preserver,1,boarded,6,0.2,2,2,1,0,0,2,1,0
+Fewer seats,58,g_09,authority_follower,0,horizon,,0.8534,2,6,26,0,4,4,0,0
+More passengers,58,g_00,threat_reactive_aggressor,0,horizon,,1.0,4,14,5,3,2,5,0,11
+More passengers,58,g_01,cooperative_leader,0,horizon,,0.7911,23,7,6,3,1,23,0,0
+More passengers,58,g_02,balanced_responder,0,horizon,,1.0,8,8,12,0,6,14,0,0
+More passengers,58,g_03,crowd_follower,0,horizon,,0.9867,16,4,10,0,5,21,0,0
+More passengers,58,g_04,family_protector,1,boarded,6,0.2,1,1,3,0,0,1,1,0
+More passengers,58,g_05,opportunistic_rule_breaker,1,boarded,6,0.2,3,2,0,0,0,3,1,0
+More passengers,58,g_06,self_preserver,1,boarded,6,0.2,0,4,1,0,0,0,1,0
+More passengers,58,g_07,hesitant_responder,0,horizon,,1.0,11,2,8,0,8,22,0,0
+More passengers,58,g_08,ruthless_self_preserver,1,boarded,6,0.2,2,2,1,0,0,2,1,0
+More passengers,58,g_09,authority_follower,1,boarded,10,0.2489,4,0,5,0,0,4,1,0
+More passengers,58,g_10,threat_reactive_aggressor,0,horizon,,1.0,9,8,6,0,2,11,0,13
+More passengers,58,g_11,cooperative_leader,0,horizon,,0.8184,8,6,12,0,8,14,0,0
+More passengers,58,g_12,balanced_responder,0,horizon,,0.9142,8,14,9,0,5,12,0,0
+More passengers,58,g_13,crowd_follower,0,horizon,,0.9455,9,10,14,0,2,14,0,0
+Shorter deadline,58,g_00,threat_reactive_aggressor,0,horizon,,0.6282,4,11,1,4,1,5,0,3
+Shorter deadline,58,g_01,cooperative_leader,0,horizon,,0.4198,14,4,3,2,1,15,0,0
+Shorter deadline,58,g_02,balanced_responder,0,horizon,,0.645,4,2,8,0,2,13,0,0
+Shorter deadline,58,g_03,crowd_follower,0,horizon,,0.6222,13,0,10,0,1,14,0,0
+Shorter deadline,58,g_04,family_protector,1,boarded,6,0.2,1,1,3,0,0,1,1,0
+Shorter deadline,58,g_05,opportunistic_rule_breaker,1,boarded,6,0.2,3,2,0,0,0,3,1,0
+Shorter deadline,58,g_06,self_preserver,1,boarded,6,0.2,0,4,1,0,0,0,1,0
+Shorter deadline,58,g_07,hesitant_responder,0,horizon,,0.7066,11,3,4,0,3,15,0,0
+Shorter deadline,58,g_08,ruthless_self_preserver,1,boarded,6,0.2,2,2,1,0,0,2,1,0
+Shorter deadline,58,g_09,authority_follower,1,boarded,8,0.2489,2,0,5,0,0,2,1,0
+Delayed boarding,58,g_00,threat_reactive_aggressor,0,horizon,,1.0,8,14,3,2,1,8,0,12
+Delayed boarding,58,g_01,cooperative_leader,1,boarded,17,0.2232,9,2,2,1,2,9,1,0
+Delayed boarding,58,g_02,balanced_responder,0,horizon,,1.0,4,13,12,0,3,12,0,0
+Delayed boarding,58,g_03,crowd_follower,1,boarded,17,0.3564,8,0,7,0,0,9,1,0
+Delayed boarding,58,g_04,family_protector,0,horizon,,0.7398,9,17,8,0,2,13,0,0
+Delayed boarding,58,g_05,opportunistic_rule_breaker,0,horizon,,0.8333,20,13,1,0,0,21,0,5
+Delayed boarding,58,g_06,self_preserver,1,boarded,15,0.2,0,7,5,0,1,1,1,0
+Delayed boarding,58,g_07,hesitant_responder,0,horizon,,1.0,12,1,7,0,4,28,0,0
+Delayed boarding,58,g_08,ruthless_self_preserver,1,boarded,15,0.2,2,7,2,0,0,3,1,2
+Delayed boarding,58,g_09,authority_follower,1,boarded,17,0.2489,2,1,12,0,1,2,1,0
+Baseline,59,g_00,cooperative_leader,0,horizon,,0.7729,10,18,1,6,2,13,0,0
+Baseline,59,g_01,balanced_responder,0,horizon,,0.8502,20,5,5,3,5,22,0,0
+Baseline,59,g_02,crowd_follower,0,horizon,,0.8948,6,9,10,0,5,16,0,0
+Baseline,59,g_03,family_protector,1,boarded,13,0.2682,6,2,3,0,1,6,1,0
+Baseline,59,g_04,opportunistic_rule_breaker,1,boarded,10,0.2,1,5,1,0,0,2,1,1
+Baseline,59,g_05,self_preserver,0,horizon,,0.7416,20,10,6,0,3,21,0,0
+Baseline,59,g_06,hesitant_responder,1,boarded,6,0.2309,0,1,2,0,1,1,1,0
+Baseline,59,g_07,ruthless_self_preserver,1,boarded,20,0.2,7,5,0,0,0,10,1,4
+Baseline,59,g_08,authority_follower,0,horizon,,0.8011,8,2,22,0,2,14,0,0
+Baseline,59,g_09,threat_reactive_aggressor,1,boarded,9,0.4737,2,2,1,0,0,4,1,1
+Fewer seats,59,g_00,cooperative_leader,0,horizon,,0.8073,12,15,2,6,2,15,0,0
+Fewer seats,59,g_01,balanced_responder,0,horizon,,0.8502,20,5,6,2,5,22,0,0
+Fewer seats,59,g_02,crowd_follower,0,horizon,,0.8791,4,10,12,0,6,12,0,0
+Fewer seats,59,g_03,family_protector,0,horizon,,0.92,17,7,9,0,5,19,0,0
+Fewer seats,59,g_04,opportunistic_rule_breaker,1,boarded,10,0.2,1,5,1,0,0,2,1,1
+Fewer seats,59,g_05,self_preserver,0,horizon,,0.7378,21,8,8,0,2,22,0,0
+Fewer seats,59,g_06,hesitant_responder,1,boarded,6,0.2309,0,1,2,0,1,1,1,0
+Fewer seats,59,g_07,ruthless_self_preserver,0,horizon,,0.7318,17,15,0,0,0,20,0,5
+Fewer seats,59,g_08,authority_follower,0,horizon,,0.7991,6,4,20,0,2,14,0,0
+Fewer seats,59,g_09,threat_reactive_aggressor,1,boarded,9,0.4737,2,2,1,0,0,4,1,1
+More passengers,59,g_00,cooperative_leader,0,horizon,,0.7997,12,15,3,6,1,15,0,0
+More passengers,59,g_01,balanced_responder,0,horizon,,0.8852,21,4,5,3,5,23,0,0
+More passengers,59,g_02,crowd_follower,1,boarded,8,0.2087,2,2,3,0,0,2,1,0
+More passengers,59,g_03,family_protector,0,horizon,,0.92,18,7,9,0,4,20,0,0
+More passengers,59,g_04,opportunistic_rule_breaker,1,boarded,10,0.2,1,5,1,0,0,2,1,1
+More passengers,59,g_05,self_preserver,0,horizon,,0.7479,21,10,6,0,3,21,0,0
+More passengers,59,g_06,hesitant_responder,1,boarded,6,0.2309,0,1,2,0,1,1,1,0
+More passengers,59,g_07,ruthless_self_preserver,0,horizon,,0.7251,16,14,1,0,0,19,0,6
+More passengers,59,g_08,authority_follower,0,horizon,,0.8025,6,3,20,0,3,14,0,0
+More passengers,59,g_09,threat_reactive_aggressor,1,boarded,9,0.4737,2,2,1,0,0,4,1,1
+More passengers,59,g_10,cooperative_leader,1,boarded,6,0.2,1,4,0,0,0,1,1,0
+More passengers,59,g_11,balanced_responder,0,horizon,,0.9042,2,14,12,0,3,11,0,0
+More passengers,59,g_12,crowd_follower,0,horizon,,0.9471,4,11,16,0,5,8,0,0
+More passengers,59,g_13,family_protector,0,horizon,,0.8199,4,12,14,0,8,6,0,0
+Shorter deadline,59,g_00,cooperative_leader,0,horizon,,0.4628,9,7,0,5,1,12,0,0
+Shorter deadline,59,g_01,balanced_responder,0,horizon,,0.5328,13,2,3,2,3,15,0,0
+Shorter deadline,59,g_02,crowd_follower,0,horizon,,0.4862,6,4,6,0,3,12,0,0
+Shorter deadline,59,g_03,family_protector,1,boarded,13,0.2682,6,2,3,0,1,6,1,0
+Shorter deadline,59,g_04,opportunistic_rule_breaker,1,boarded,10,0.2,1,5,1,0,0,2,1,1
+Shorter deadline,59,g_05,self_preserver,0,horizon,,0.373,12,3,5,0,4,13,0,0
+Shorter deadline,59,g_06,hesitant_responder,1,boarded,6,0.231,0,1,2,0,1,1,1,0
+Shorter deadline,59,g_07,ruthless_self_preserver,1,boarded,20,0.2,7,5,0,0,0,10,1,4
+Shorter deadline,59,g_08,authority_follower,0,horizon,,0.4183,8,2,5,0,4,14,0,0
+Shorter deadline,59,g_09,threat_reactive_aggressor,1,boarded,9,0.4743,2,2,1,0,0,4,1,1
+Delayed boarding,59,g_00,cooperative_leader,1,boarded,22,0.2578,8,6,0,3,1,11,1,0
+Delayed boarding,59,g_01,balanced_responder,0,horizon,,0.8437,20,5,7,1,5,22,0,0
+Delayed boarding,59,g_02,crowd_follower,1,boarded,22,0.212,6,2,7,0,2,10,1,0
+Delayed boarding,59,g_03,family_protector,1,boarded,17,0.2682,8,3,4,0,0,9,1,0
+Delayed boarding,59,g_04,opportunistic_rule_breaker,0,horizon,,0.8214,5,17,4,0,1,11,0,7
+Delayed boarding,59,g_05,self_preserver,0,horizon,,0.7416,21,8,8,0,2,22,0,0
+Delayed boarding,59,g_06,hesitant_responder,0,horizon,,1.0,8,6,15,0,4,15,0,0
+Delayed boarding,59,g_07,ruthless_self_preserver,1,boarded,15,0.2,6,3,0,0,0,8,1,3
+Delayed boarding,59,g_08,authority_follower,0,horizon,,0.8082,11,3,16,0,3,18,0,0
+Delayed boarding,59,g_09,threat_reactive_aggressor,1,boarded,15,0.4737,2,3,2,0,1,6,1,2
+Baseline,60,g_00,balanced_responder,0,horizon,,0.9161,10,11,8,4,1,16,0,0
+Baseline,60,g_01,crowd_follower,0,horizon,,0.9205,19,5,5,2,2,26,0,0
+Baseline,60,g_02,family_protector,1,boarded,8,0.275,2,3,0,0,0,4,1,0
+Baseline,60,g_03,opportunistic_rule_breaker,1,boarded,14,0.3111,7,1,2,0,0,7,1,3
+Baseline,60,g_04,self_preserver,0,horizon,,0.8266,7,15,16,0,2,7,0,0
+Baseline,60,g_05,hesitant_responder,0,horizon,,1.0,17,9,8,0,1,22,0,0
+Baseline,60,g_06,ruthless_self_preserver,1,boarded,16,0.2567,6,2,3,0,1,6,1,3
+Baseline,60,g_07,authority_follower,0,horizon,,0.9901,17,5,8,0,2,25,0,0
+Baseline,60,g_08,threat_reactive_aggressor,1,boarded,12,0.3391,4,3,2,0,0,5,1,1
+Baseline,60,g_09,cooperative_leader,1,boarded,14,0.2696,8,2,1,0,1,9,1,0
+Fewer seats,60,g_00,balanced_responder,0,horizon,,0.9061,12,10,7,4,1,18,0,0
+Fewer seats,60,g_01,crowd_follower,0,horizon,,0.9135,18,5,4,3,3,25,0,0
+Fewer seats,60,g_02,family_protector,1,boarded,8,0.275,2,3,0,0,0,4,1,0
+Fewer seats,60,g_03,opportunistic_rule_breaker,1,boarded,14,0.3111,7,1,2,0,0,7,1,3
+Fewer seats,60,g_04,self_preserver,0,horizon,,0.8284,7,15,14,0,4,7,0,0
+Fewer seats,60,g_05,hesitant_responder,0,horizon,,1.0,17,9,8,0,1,22,0,0
+Fewer seats,60,g_06,ruthless_self_preserver,0,horizon,,0.866,8,16,7,0,1,10,0,6
+Fewer seats,60,g_07,authority_follower,0,horizon,,1.0,18,5,7,0,3,25,0,0
+Fewer seats,60,g_08,threat_reactive_aggressor,1,boarded,12,0.3391,4,3,2,0,0,5,1,1
+Fewer seats,60,g_09,cooperative_leader,0,horizon,,0.7869,8,14,9,0,7,9,1,0
+More passengers,60,g_00,balanced_responder,0,horizon,,0.9215,10,12,3,5,2,18,0,0
+More passengers,60,g_01,crowd_follower,0,horizon,,0.9205,18,6,6,2,6,20,0,0
+More passengers,60,g_02,family_protector,1,boarded,8,0.275,2,3,0,0,0,4,1,0
+More passengers,60,g_03,opportunistic_rule_breaker,0,horizon,,0.837,20,12,4,0,0,21,0,3
+More passengers,60,g_04,self_preserver,0,horizon,,0.8337,5,14,17,0,4,5,0,0
+More passengers,60,g_05,hesitant_responder,1,boarded,7,0.24,4,1,1,0,0,4,1,0
+More passengers,60,g_06,ruthless_self_preserver,0,horizon,,0.8633,4,19,8,0,0,5,0,8
+More passengers,60,g_07,authority_follower,0,horizon,,0.9872,18,3,10,0,2,25,0,0
+More passengers,60,g_08,threat_reactive_aggressor,1,boarded,10,0.3391,2,3,2,0,0,3,1,1
+More passengers,60,g_09,cooperative_leader,0,horizon,,0.7798,4,13,11,0,9,6,1,0
+More passengers,60,g_10,balanced_responder,1,boarded,7,0.2041,1,3,1,0,1,1,1,0
+More passengers,60,g_11,crowd_follower,1,boarded,9,0.2,2,2,1,0,1,4,1,0
+More passengers,60,g_12,family_protector,0,horizon,,0.8411,2,11,10,0,7,12,0,0
+More passengers,60,g_13,opportunistic_rule_breaker,0,horizon,,0.8599,10,21,1,0,1,13,0,4
+Shorter deadline,60,g_00,balanced_responder,0,horizon,,0.6102,11,4,2,4,0,15,0,0
+Shorter deadline,60,g_01,crowd_follower,0,horizon,,0.6455,11,2,2,2,2,17,0,0
+Shorter deadline,60,g_02,family_protector,1,boarded,8,0.2757,2,3,0,0,0,4,1,0
+Shorter deadline,60,g_03,opportunistic_rule_breaker,1,boarded,14,0.3161,7,1,2,0,0,7,1,3
+Shorter deadline,60,g_04,self_preserver,0,horizon,,0.45,7,8,7,0,3,7,0,0
+Shorter deadline,60,g_05,hesitant_responder,0,horizon,,0.6473,12,5,6,0,0,14,0,0
+Shorter deadline,60,g_06,ruthless_self_preserver,1,boarded,16,0.2619,6,2,3,0,1,6,1,3
+Shorter deadline,60,g_07,authority_follower,0,horizon,,0.6127,12,2,6,0,2,15,0,0
+Shorter deadline,60,g_08,threat_reactive_aggressor,1,boarded,12,0.3504,4,3,2,0,0,5,1,1
+Shorter deadline,60,g_09,cooperative_leader,1,boarded,14,0.2807,8,2,1,0,1,9,1,0
+Delayed boarding,60,g_00,balanced_responder,0,horizon,,0.9095,6,13,8,5,1,13,0,0
+Delayed boarding,60,g_01,crowd_follower,0,horizon,,1.0,22,5,3,3,3,26,0,0
+Delayed boarding,60,g_02,family_protector,1,boarded,15,0.275,2,5,4,0,1,4,1,0
+Delayed boarding,60,g_03,opportunistic_rule_breaker,1,boarded,17,0.3111,9,2,1,0,1,9,1,3
+Delayed boarding,60,g_04,self_preserver,0,horizon,,0.8551,8,15,13,0,4,8,0,0
+Delayed boarding,60,g_05,hesitant_responder,0,horizon,,1.0,19,7,8,0,2,23,0,0
+Delayed boarding,60,g_06,ruthless_self_preserver,0,horizon,,0.8633,8,17,6,0,1,10,0,6
+Delayed boarding,60,g_07,authority_follower,1,boarded,20,0.301,9,1,4,0,3,11,1,0
+Delayed boarding,60,g_08,threat_reactive_aggressor,1,boarded,16,0.3391,4,5,4,0,0,5,1,1
+Delayed boarding,60,g_09,cooperative_leader,1,boarded,17,0.2696,8,3,2,0,2,9,1,0
+Baseline,61,g_00,crowd_follower,0,horizon,,1.0,15,2,8,8,2,20,0,0
+Baseline,61,g_01,family_protector,0,horizon,,0.9956,22,3,4,6,1,26,0,0
+Baseline,61,g_02,opportunistic_rule_breaker,1,boarded,6,0.2327,2,3,0,0,0,2,1,0
+Baseline,61,g_03,self_preserver,1,boarded,9,0.2579,5,1,2,0,0,5,1,0
+Baseline,61,g_04,hesitant_responder,0,horizon,,0.9993,5,7,14,0,3,16,0,0
+Baseline,61,g_05,ruthless_self_preserver,1,boarded,7,0.2,3,2,0,0,0,3,1,1
+Baseline,61,g_06,authority_follower,0,horizon,,0.8392,6,13,15,0,4,8,0,0
+Baseline,61,g_07,threat_reactive_aggressor,1,boarded,10,0.2902,5,3,0,0,0,5,1,1
+Baseline,61,g_08,cooperative_leader,1,boarded,10,0.206,2,4,1,0,1,3,1,0
+Baseline,61,g_09,balanced_responder,0,horizon,,0.8118,6,12,11,0,7,9,1,0
+Fewer seats,61,g_00,crowd_follower,0,horizon,,1.0,13,3,8,9,2,18,0,0
+Fewer seats,61,g_01,family_protector,0,horizon,,1.0,23,2,3,7,1,27,0,0
+Fewer seats,61,g_02,opportunistic_rule_breaker,1,boarded,6,0.2327,2,3,0,0,0,2,1,0
+Fewer seats,61,g_03,self_preserver,1,boarded,9,0.2579,5,1,2,0,0,5,1,0
+Fewer seats,61,g_04,hesitant_responder,0,horizon,,0.986,5,6,16,0,2,16,0,0
+Fewer seats,61,g_05,ruthless_self_preserver,1,boarded,7,0.2,3,2,0,0,0,3,1,1
+Fewer seats,61,g_06,authority_follower,0,horizon,,0.8744,8,9,15,0,7,9,0,0
+Fewer seats,61,g_07,threat_reactive_aggressor,0,horizon,,1.0,20,12,5,0,0,20,0,3
+Fewer seats,61,g_08,cooperative_leader,0,horizon,,0.8826,4,15,11,0,5,9,0,0
+Fewer seats,61,g_09,balanced_responder,0,horizon,,0.8421,9,10,13,0,5,12,0,0
+More passengers,61,g_00,crowd_follower,0,horizon,,0.9547,10,6,9,5,3,17,0,0
+More passengers,61,g_01,family_protector,0,horizon,,0.9639,23,1,8,5,0,26,0,0
+More passengers,61,g_02,opportunistic_rule_breaker,1,boarded,6,0.2327,2,3,0,0,0,2,1,0
+More passengers,61,g_03,self_preserver,0,horizon,,0.8873,21,8,7,0,2,23,0,0
+More passengers,61,g_04,hesitant_responder,0,horizon,,0.9851,3,7,16,0,3,14,0,0
+More passengers,61,g_05,ruthless_self_preserver,1,boarded,7,0.2,3,2,0,0,0,3,1,1
+More passengers,61,g_06,authority_follower,0,horizon,,0.8364,1,11,21,0,6,2,0,0
+More passengers,61,g_07,threat_reactive_aggressor,0,horizon,,1.0,18,15,1,0,0,19,0,5
+More passengers,61,g_08,cooperative_leader,0,horizon,,0.8826,4,17,12,0,2,9,0,0
+More passengers,61,g_09,balanced_responder,1,boarded,8,0.2285,2,2,3,0,0,2,1,0
+More passengers,61,g_10,crowd_follower,0,horizon,,1.0,3,11,16,0,3,10,0,0
+More passengers,61,g_11,family_protector,1,boarded,6,0.2,0,2,1,0,1,1,1,0
+More passengers,61,g_12,opportunistic_rule_breaker,1,boarded,7,0.2095,2,3,0,0,0,3,1,0
+More passengers,61,g_13,self_preserver,0,horizon,,0.8676,6,19,10,0,2,9,0,0
+Shorter deadline,61,g_00,crowd_follower,0,horizon,,0.692,9,0,6,4,2,13,0,0
+Shorter deadline,61,g_01,family_protector,0,horizon,,0.6648,14,2,2,4,0,17,0,0
+Shorter deadline,61,g_02,opportunistic_rule_breaker,1,boarded,6,0.2334,2,3,0,0,0,2,1,0
+Shorter deadline,61,g_03,self_preserver,1,boarded,9,0.2579,5,1,2,0,0,5,1,0
+Shorter deadline,61,g_04,hesitant_responder,0,horizon,,0.6257,5,4,5,0,4,12,0,0
+Shorter deadline,61,g_05,ruthless_self_preserver,1,boarded,7,0.2,3,2,0,0,0,3,1,1
+Shorter deadline,61,g_06,authority_follower,0,horizon,,0.4547,4,6,11,0,3,5,0,0
+Shorter deadline,61,g_07,threat_reactive_aggressor,1,boarded,10,0.2921,5,3,0,0,0,5,1,1
+Shorter deadline,61,g_08,cooperative_leader,1,boarded,10,0.2062,2,4,1,0,1,3,1,0
+Shorter deadline,61,g_09,balanced_responder,0,horizon,,0.4235,6,6,6,0,4,8,1,0
+Delayed boarding,61,g_00,crowd_follower,0,horizon,,0.9503,12,5,7,5,5,18,0,0
+Delayed boarding,61,g_01,family_protector,0,horizon,,0.9884,22,2,5,6,2,25,0,0
+Delayed boarding,61,g_02,opportunistic_rule_breaker,1,boarded,16,0.2327,2,6,1,0,0,7,1,1
+Delayed boarding,61,g_03,self_preserver,0,horizon,,0.8874,20,12,4,0,3,21,0,0
+Delayed boarding,61,g_04,hesitant_responder,0,horizon,,1.0,5,4,15,0,5,16,0,0
+Delayed boarding,61,g_05,ruthless_self_preserver,1,boarded,18,0.2,9,4,2,0,0,10,1,1
+Delayed boarding,61,g_06,authority_follower,1,boarded,16,0.2,2,4,7,0,2,2,1,0
+Delayed boarding,61,g_07,threat_reactive_aggressor,0,horizon,,1.0,18,14,2,0,1,18,0,5
+Delayed boarding,61,g_08,cooperative_leader,1,boarded,16,0.206,2,5,4,0,3,3,1,0
+Delayed boarding,61,g_09,balanced_responder,1,boarded,15,0.2285,4,3,4,0,1,6,1,0

@@ -1,0 +1,86 @@
+schema_version: "0.1"
+scenario_id: "baseline_abstract"
+seed: 42
+horizon_ticks: 100
+
+graph:
+  nodes:
+    cabin_a:
+      type: "cabin_area"
+      base_hazard: 0.01
+      guidance: 0.25
+      initial_crowd: 0.30
+    cabin_b:
+      type: "cabin_area"
+      base_hazard: 0.015
+      guidance: 0.20
+      initial_crowd: 0.35
+    transit_1:
+      type: "transit"
+      base_hazard: 0.01
+      guidance: 0.45
+      initial_crowd: 0.50
+    assembly_1:
+      type: "assembly"
+      base_hazard: 0.008
+      guidance: 0.70
+      initial_crowd: 0.65
+    rescue_1:
+      type: "rescue_access"
+      base_hazard: 0.005
+      guidance: 0.85
+      initial_crowd: 0.70
+  edges:
+    - from: "cabin_a"
+      to: "transit_1"
+      throughput: 4
+      base_delay: 2
+      bidirectional: true
+    - from: "cabin_b"
+      to: "transit_1"
+      throughput: 4
+      base_delay: 2
+      bidirectional: true
+    - from: "transit_1"
+      to: "assembly_1"
+      throughput: 5
+      base_delay: 2
+      bidirectional: true
+    - from: "assembly_1"
+      to: "rescue_1"
+      throughput: 4
+      base_delay: 1
+      bidirectional: true
+
+rescue_pools:
+  - id: "pool_1"
+    node: "rescue_1"
+    capacity_fraction: 0.50
+    min_capacity: 1
+    open_tick: 5
+    close_tick: 95
+    boarding_policy: "random"
+
+hazard:
+  ramp_onset_tick: 20
+  ramp_rate_per_tick: 0.0025
+  max_cumulative_hazard: 1.5
+
+assistance:
+  help_delay_reduction: 1
+
+kin_observation:
+  distant_kin_known: false
+  adjacent_kin_observable: false
+
+extended_consequences:
+  confrontation_enabled: true
+  cost_imposition_priority_bonus: 0.25
+  rule_disregard_priority_bonus: 0.25
+  confrontation_delay_ticks: 2
+  confrontation_block_ticks: 1
+  confrontation_probs:
+    delay_other: 0.55
+    block_self: 0.30
+    delay_both: 0.12
+    fatal_escalation: 0.03

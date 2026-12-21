@@ -1,0 +1,78 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61
+  ],
+  "conditions": {
+    "Baseline": [
+      10,
+      5,
+      40,
+      "baseline_abstract"
+    ],
+    "Fewer seats": [
+      10,
+      3,
+      40,
+      "baseline_abstract"
+    ],
+    "More passengers": [
+      14,
+      5,
+      40,
+      "baseline_abstract"
+    ],
+    "Shorter deadline": [
+      10,
+      5,
+      25,
+      "baseline_abstract"
+    ],
+    "Delayed boarding": [
+      10,
+      5,
+      40,
+      "delayed_boarding"
+    ]
+  },
+  "condition_fields": [
+    "passengers",
+    "seats",
+    "sinking_tick",
+    "scenario"
+  ],
+  "roster_order": [
+    "family_protector",
+    "opportunistic_rule_breaker",
+    "self_preserver",
+    "hesitant_responder",
+    "ruthless_self_preserver",
+    "authority_follower",
+    "threat_reactive_aggressor",
+    "cooperative_leader",
+    "balanced_responder",
+    "crowd_follower"
+  ],
+  "policy": "local",
+  "independent_decision_streams": true,
+  "roster_rotation": "one position per seed",
+  "live_jev_calls": 0
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Night Crossing | Evacuation simulator</title>
+  <meta name="description" content="An interactive Titanic inspired pixel art evacuation simulator. Set lifeboat capacity, assign ten fictional personality profiles, and inspect decisions as the ship sinks.">
+  <link rel="icon" href="data:,">
+  <style>
+    :root{color-scheme:dark;--ink:#dbe6e6;--quiet:#a1b2b6;--base:#0b1319;--panel:#111e25;--line:#2c4148;--warm:#ffd38e;--sea:#83d7cb;--mono:ui-monospace,Consolas,monospace}
+    *{box-sizing:border-box}body{margin:0;background:var(--base);color:var(--ink);font:15px/1.45 system-ui,sans-serif}button,input,select{font:inherit;color:inherit}button,select,input[type=number]{border:1px solid var(--line);background:#14242b;padding:8px 10px;border-radius:3px}button{cursor:pointer}button:hover,select:hover{border-color:var(--sea)}button:disabled{opacity:.42;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,canvas:focus-visible,a:focus-visible{outline:2px solid var(--warm);outline-offset:3px}.mono,.eyebrow,dt,table{font-family:var(--mono)}
+    .shell{max-width:1480px;margin:auto;padding:26px 36px 24px}.mast{display:flex;align-items:end;justify-content:space-between;gap:18px;padding-bottom:19px;border-bottom:1px solid var(--line);margin-bottom:18px}.brand{display:flex;align-items:center;gap:14px}.mark{width:37px;height:37px;display:grid;place-items:center;color:var(--sea);border:1px solid #426266;font:700 23px var(--mono)}.eyebrow{margin:0;color:var(--sea);font-size:11px;text-transform:uppercase;letter-spacing:.16em}h1,h2,p{margin:0}h1{font:700 clamp(24px,3vw,36px)/1.1 var(--mono);letter-spacing:-.06em}.mast p:last-child{color:var(--quiet);font-size:13px}.tools{display:flex;align-items:end;gap:7px;flex-wrap:wrap}.tools label{display:grid;gap:3px;color:var(--quiet);font:11px var(--mono)}.tools input{width:84px}.tools button{color:var(--sea)}
+    .columns{display:grid;grid-template-columns:minmax(0,1fr) 292px;gap:17px;align-items:start}.stage,.inspector{background:var(--panel);border:1px solid var(--line)}.readout{display:flex;gap:20px;justify-content:space-between;align-items:center;padding:10px 13px;background:#101e26;border-bottom:1px solid var(--line);font:11px var(--mono);color:var(--quiet)}.readout strong{color:var(--ink);font-weight:600}.counts{display:flex;gap:13px;flex-wrap:wrap;justify-content:end}.counts span{white-space:nowrap}.counts b{color:var(--ink)}.counts .safe b{color:var(--sea)}.viewport{position:relative;background:#0b2735}.viewport canvas{display:block;width:100%;height:auto;image-rendering:pixelated;cursor:crosshair}.vis-label{position:absolute;top:10px;left:13px;color:#b1c9cc;font:10px var(--mono);pointer-events:none}.legend{position:absolute;bottom:9px;left:13px;display:flex;gap:10px;color:#bed0d1;font:10px var(--mono);pointer-events:none}.legend i{display:inline-block;width:6px;height:6px;background:var(--warm);margin-right:5px}.legend span:last-child i{background:var(--sea)}
+    .transport{display:grid;grid-template-columns:auto minmax(90px,1fr) auto;align-items:center;gap:13px;padding:12px 13px;border-top:1px solid var(--line)}.transport div:first-child{display:flex;gap:6px}.transport button{font:12px var(--mono);padding:8px 9px;min-height:34px}.transport button:first-child{background:var(--warm);border-color:var(--warm);color:#192125;min-width:64px;font-weight:bold}.transport label{display:flex;align-items:center;gap:7px;font:11px var(--mono);color:var(--quiet)}input[type=range]{width:100%;min-width:0;accent-color:var(--warm)}.speed{padding:5px;font:12px var(--mono)}
+    .inspector header{padding:13px 14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.inspector h2{font:700 15px var(--mono)}.inspector header span{font:10px var(--mono);color:var(--sea)}.details{padding:15px 14px 13px}.details h3{font:700 20px var(--mono);margin:9px 0 8px;letter-spacing:-.05em}.details select{width:100%;padding:6px 8px;font:12px var(--mono)}dl{margin:12px 0 0;display:grid;grid-template-columns:auto 1fr;gap:8px 9px;font-size:12px}dt{color:var(--quiet)}dd{margin:0;text-align:right;overflow-wrap:anywhere}#action{color:var(--warm);font-family:var(--mono)}.meters{display:grid;gap:7px;margin:16px 0 0}.meters label{display:grid;grid-template-columns:68px 1fr 39px;gap:6px;align-items:center;font:11px var(--mono);color:var(--quiet)}meter{width:100%;height:12px;accent-color:var(--sea)}meter::-webkit-meter-optimum-value{background:var(--sea)}.events{border-top:1px solid var(--line);padding:12px 14px}.events h2{font-size:12px;color:var(--quiet);margin-bottom:8px}.events ol{list-style:none;padding:0;margin:0;display:grid;gap:6px;font:11px/1.4 var(--mono);min-height:52px}.events li{overflow-wrap:anywhere}.events time{color:var(--sea);margin-right:6px}.foot{display:flex;justify-content:space-between;gap:14px;color:var(--quiet);font:12px var(--mono);margin-top:14px}.foot a{color:var(--sea)}#notice[role=alert]:not(:empty){color:var(--warm);padding:12px 14px}
+    @media(max-width:960px){.shell{padding:18px}.columns{grid-template-columns:minmax(0,1fr) 232px;gap:12px}.transport{gap:7px}.counts{gap:7px}}@media(max-width:720px){.mast{align-items:start;flex-direction:column}.columns{grid-template-columns:1fr}.shell{padding:12px}.transport{grid-template-columns:1fr auto}.transport label{grid-row:2;grid-column:1/-1}.foot{flex-wrap:wrap}.legend{display:none}}
+    #tick{white-space:nowrap}#choices{font:11px var(--mono);color:var(--quiet);margin-top:12px}
+    [hidden]{display:none!important}.tools .compact{width:72px}.roster{margin:-5px 0 15px;color:var(--quiet);font:12px var(--mono)}.roster summary{cursor:pointer;width:max-content;color:var(--sea)}.roster-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:9px}.roster-grid label{display:grid;gap:3px}.roster-grid select{min-width:0;width:100%;font:12px system-ui,sans-serif}.clock{color:var(--warm);white-space:nowrap}.clock.urgent{color:#ffa084}.meters[hidden]{display:none}
+    .results{padding:12px 14px;border-top:1px solid var(--line)}.results h2{font-size:12px;margin-bottom:8px}.results table{width:100%;border-collapse:collapse;font-size:11px}.results th,.results td{padding:3px 0;text-align:left;font-weight:400}.results thead{color:var(--quiet)}.results td:last-child,.results th:last-child{text-align:right;white-space:nowrap}
+  </style>
+  <script src="/assets/pixel-scene.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="mast">
+      <div class="brand"><div class="mark" aria-hidden="true">≈</div><div><p class="eyebrow">Evacuation simulator</p><h1>Night Crossing</h1><p>Watch the boat deck clear, one decision at a time.</p></div></div>
+      <form class="tools" id="setup">
+        <label>Mode<select id="run-mode"><option value="live">Live simulation</option><option value="recorded">Recorded run</option></select></label>
+        <label data-recorded hidden>Scenario<select id="scenario"><option value="baseline_abstract">Night evacuation</option><option value="limited_lifeboats">Limited lifeboat seats</option><option value="delayed_boarding">Delayed boarding (tick 14)</option></select></label>
+        <label data-recorded hidden>Policy<select id="policy-mode"><option value="local">Local policy</option><option value="jev_mock">Jev mock (Elena, cap 6)</option></select></label>
+        <label data-live>Scenario<select id="live-scenario"><option value="baseline_abstract">Night evacuation</option><option value="delayed_boarding">Delayed boarding</option><option value="baseline_no_confrontation">No confrontation</option></select></label>
+        <label data-live>Passengers<input id="population" class="compact" type="number" min="2" max="16" value="8" required></label>
+        <label data-live>Lifeboat seats<input id="seats" class="compact" type="number" min="1" max="7" value="4" required></label>
+        <label data-live>Sink after (s)<input id="deadline" class="compact" type="number" min="6" max="100" value="35" required></label>
+        <label>Seed<input id="seed" type="number" min="0" step="1" value="42" required></label><button id="load" type="submit">New run</button>
+      </form>
+    </header>
+    <details class="roster" data-live><summary>Passenger personalities</summary><div class="roster-grid" id="roster"></div></details>
+    <div class="columns">
+      <section class="stage" aria-label="Evacuation scene">
+        <div class="readout"><strong id="phase">Preparing the deck</strong><div class="counts"><span class="clock" id="countdown" hidden></span><span><b id="active-count">–</b> active</span><span class="safe"><b id="safe-count">–</b> safe</span><span><b id="seat-count">–</b> seats left</span></div></div>
+        <div class="viewport"><canvas id="deck" width="480" height="270" tabindex="0" aria-label="Pixel-art ship deck. Use the passenger selector to inspect a character."></canvas><span class="vis-label">BOAT DECK / OVERHEAD</span><div class="legend" aria-hidden="true"><span><i></i>Selected passenger</span><span><i></i>Rescued</span></div></div>
+        <div class="transport"><div><button id="play" type="button" disabled>Play</button><button id="step" type="button" disabled>Step</button><button id="restart" type="button" disabled>Reset</button></div><label><input id="timeline" type="range" min="0" max="0" value="0" disabled aria-label="Replay tick"><output id="tick">0 / 0</output></label><select class="speed" id="speed" aria-label="Playback speed"><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select></div>
+      </section>
+      <aside class="inspector" aria-label="Passenger inspector">
+        <header><h2>Passenger inspector</h2><span id="policy">LOCAL POLICY</span></header>
+        <div class="details"><select id="passenger" aria-label="Select passenger" disabled><option>Loading passengers</option></select><h3 id="name">Passenger</h3>
+          <dl><dt>Profile</dt><dd id="profile">–</dd><dt>Area</dt><dd id="area">–</dd><dt>Status</dt><dd id="status">–</dd><dt>Source</dt><dd id="source">–</dd><dt>Last action</dt><dd id="action">–</dd><dt>Resolution</dt><dd id="resolution">–</dd></dl>
+          <p id="choices"></p>
+          <div class="meters"><label>Stress<meter id="stress-meter" min="0" max="1" value="0"></meter><span id="stress">0.00</span></label><label>Exposure<meter id="hazard-meter" min="0" max="1.5" value="0"></meter><span id="hazard">0.00</span></label></div>
+          <dl id="decision-cues" hidden><dt>Decision threat</dt><dd id="cue-threat"></dd><dt>Decision uncertainty</dt><dd id="cue-ambiguity"></dd><dt>Deadline pressure</dt><dd id="pressure"></dd></dl>
+        </div>
+        <div class="events"><h2>Recent events</h2><ol id="events"><li>Waiting for the run.</li></ol></div>
+        <div class="results" id="results" hidden><h2>Survival by personality</h2><table><thead><tr><th scope="col">Personality</th><th scope="col">Safe / assigned</th></tr></thead><tbody id="personality-results"></tbody></table></div>
+      </aside>
+    </div>
+    <p id="notice" role="alert"></p>
+    <footer class="foot"><span>Fictional evacuation · 1 tick = 1 simulation second</span></footer>
+  </main>
+</body>
+</html>

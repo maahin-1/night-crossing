@@ -1,0 +1,16 @@
+condition,outcome,count
+Baseline,boarded,100
+Baseline,confrontation_escalation,4
+Baseline,horizon,96
+Fewer seats,boarded,60
+Fewer seats,confrontation_escalation,3
+Fewer seats,horizon,137
+More passengers,boarded,100
+More passengers,confrontation_escalation,11
+More passengers,horizon,169
+Shorter deadline,boarded,100
+Shorter deadline,confrontation_escalation,2
+Shorter deadline,horizon,98
+Delayed boarding,boarded,100
+Delayed boarding,confrontation_escalation,6
+Delayed boarding,horizon,94
