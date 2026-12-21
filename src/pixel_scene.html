@@ -7,55 +7,283 @@
   <meta name="description" content="An interactive Titanic inspired pixel art evacuation simulator. Set lifeboat capacity, assign ten fictional personality profiles, and inspect decisions as the ship sinks.">
   <link rel="icon" href="data:,">
   <style>
-    :root{color-scheme:dark;--ink:#dbe6e6;--quiet:#a1b2b6;--base:#0b1319;--panel:#111e25;--line:#2c4148;--warm:#ffd38e;--sea:#83d7cb;--mono:ui-monospace,Consolas,monospace}
-    *{box-sizing:border-box}body{margin:0;background:var(--base);color:var(--ink);font:15px/1.45 system-ui,sans-serif}button,input,select{font:inherit;color:inherit}button,select,input[type=number]{border:1px solid var(--line);background:#14242b;padding:8px 10px;border-radius:3px}button{cursor:pointer}button:hover,select:hover{border-color:var(--sea)}button:disabled{opacity:.42;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,canvas:focus-visible,a:focus-visible{outline:2px solid var(--warm);outline-offset:3px}.mono,.eyebrow,dt,table{font-family:var(--mono)}
-    .shell{max-width:1480px;margin:auto;padding:26px 36px 24px}.mast{display:flex;align-items:end;justify-content:space-between;gap:18px;padding-bottom:19px;border-bottom:1px solid var(--line);margin-bottom:18px}.brand{display:flex;align-items:center;gap:14px}.mark{width:37px;height:37px;display:grid;place-items:center;color:var(--sea);border:1px solid #426266;font:700 23px var(--mono)}.eyebrow{margin:0;color:var(--sea);font-size:11px;text-transform:uppercase;letter-spacing:.16em}h1,h2,p{margin:0}h1{font:700 clamp(24px,3vw,36px)/1.1 var(--mono);letter-spacing:-.06em}.mast p:last-child{color:var(--quiet);font-size:13px}.tools{display:flex;align-items:end;gap:7px;flex-wrap:wrap}.tools label{display:grid;gap:3px;color:var(--quiet);font:11px var(--mono)}.tools input{width:84px}.tools button{color:var(--sea)}
-    .columns{display:grid;grid-template-columns:minmax(0,1fr) 292px;gap:17px;align-items:start}.stage,.inspector{background:var(--panel);border:1px solid var(--line)}.readout{display:flex;gap:20px;justify-content:space-between;align-items:center;padding:10px 13px;background:#101e26;border-bottom:1px solid var(--line);font:11px var(--mono);color:var(--quiet)}.readout strong{color:var(--ink);font-weight:600}.counts{display:flex;gap:13px;flex-wrap:wrap;justify-content:end}.counts span{white-space:nowrap}.counts b{color:var(--ink)}.counts .safe b{color:var(--sea)}.viewport{position:relative;background:#0b2735}.viewport canvas{display:block;width:100%;height:auto;image-rendering:pixelated;cursor:crosshair}.vis-label{position:absolute;top:10px;left:13px;color:#b1c9cc;font:10px var(--mono);pointer-events:none}.legend{position:absolute;bottom:9px;left:13px;display:flex;gap:10px;color:#bed0d1;font:10px var(--mono);pointer-events:none}.legend i{display:inline-block;width:6px;height:6px;background:var(--warm);margin-right:5px}.legend span:last-child i{background:var(--sea)}
-    .transport{display:grid;grid-template-columns:auto minmax(90px,1fr) auto;align-items:center;gap:13px;padding:12px 13px;border-top:1px solid var(--line)}.transport div:first-child{display:flex;gap:6px}.transport button{font:12px var(--mono);padding:8px 9px;min-height:34px}.transport button:first-child{background:var(--warm);border-color:var(--warm);color:#192125;min-width:64px;font-weight:bold}.transport label{display:flex;align-items:center;gap:7px;font:11px var(--mono);color:var(--quiet)}input[type=range]{width:100%;min-width:0;accent-color:var(--warm)}.speed{padding:5px;font:12px var(--mono)}
-    .inspector header{padding:13px 14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.inspector h2{font:700 15px var(--mono)}.inspector header span{font:10px var(--mono);color:var(--sea)}.details{padding:15px 14px 13px}.details h3{font:700 20px var(--mono);margin:9px 0 8px;letter-spacing:-.05em}.details select{width:100%;padding:6px 8px;font:12px var(--mono)}dl{margin:12px 0 0;display:grid;grid-template-columns:auto 1fr;gap:8px 9px;font-size:12px}dt{color:var(--quiet)}dd{margin:0;text-align:right;overflow-wrap:anywhere}#action{color:var(--warm);font-family:var(--mono)}.meters{display:grid;gap:7px;margin:16px 0 0}.meters label{display:grid;grid-template-columns:68px 1fr 39px;gap:6px;align-items:center;font:11px var(--mono);color:var(--quiet)}meter{width:100%;height:12px;accent-color:var(--sea)}meter::-webkit-meter-optimum-value{background:var(--sea)}.events{border-top:1px solid var(--line);padding:12px 14px}.events h2{font-size:12px;color:var(--quiet);margin-bottom:8px}.events ol{list-style:none;padding:0;margin:0;display:grid;gap:6px;font:11px/1.4 var(--mono);min-height:52px}.events li{overflow-wrap:anywhere}.events time{color:var(--sea);margin-right:6px}.foot{display:flex;justify-content:space-between;gap:14px;color:var(--quiet);font:12px var(--mono);margin-top:14px}.foot a{color:var(--sea)}#notice[role=alert]:not(:empty){color:var(--warm);padding:12px 14px}
-    @media(max-width:960px){.shell{padding:18px}.columns{grid-template-columns:minmax(0,1fr) 232px;gap:12px}.transport{gap:7px}.counts{gap:7px}}@media(max-width:720px){.mast{align-items:start;flex-direction:column}.columns{grid-template-columns:1fr}.shell{padding:12px}.transport{grid-template-columns:1fr auto}.transport label{grid-row:2;grid-column:1/-1}.foot{flex-wrap:wrap}.legend{display:none}}
-    #tick{white-space:nowrap}#choices{font:11px var(--mono);color:var(--quiet);margin-top:12px}
-    [hidden]{display:none!important}.tools .compact{width:72px}.roster{margin:-5px 0 15px;color:var(--quiet);font:12px var(--mono)}.roster summary{cursor:pointer;width:max-content;color:var(--sea)}.roster-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:9px}.roster-grid label{display:grid;gap:3px}.roster-grid select{min-width:0;width:100%;font:12px system-ui,sans-serif}.clock{color:var(--warm);white-space:nowrap}.clock.urgent{color:#ffa084}.meters[hidden]{display:none}
-    .results{padding:12px 14px;border-top:1px solid var(--line)}.results h2{font-size:12px;margin-bottom:8px}.results table{width:100%;border-collapse:collapse;font-size:11px}.results th,.results td{padding:3px 0;text-align:left;font-weight:400}.results thead{color:var(--quiet)}.results td:last-child,.results th:last-child{text-align:right;white-space:nowrap}
+    :root {
+      color-scheme: dark;
+      --night: #111a18;
+      --deck: #1b2722;
+      --raised: #24332a;
+      --inset: #141f1a;
+      --line: #46564a;
+      --text: #f2e7cf;
+      --dim: #bac3b0;
+      --gold: #ebbe78;
+      --mint: #abceac;
+      --paper: #e9dbba;
+      --paper-dark: #dfcca5;
+      --oxblood: #522a29;
+      --mono: ui-monospace, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body {
+      margin: 0;
+      background: var(--night);
+      color: var(--text);
+      font: 14px/1.4 system-ui, sans-serif;
+    }
+    button, input, select { font: inherit; color: inherit; }
+    h1, h2, h3, p { margin: 0; }
+    button, select, input[type="number"] {
+      min-height: 38px;
+      border: 1px solid var(--line);
+      background: var(--inset);
+      padding: 6px 10px;
+    }
+    button { cursor: pointer; }
+    button:hover:not(:disabled), select:hover:not(:disabled) { border-color: var(--gold); }
+    button:disabled, select:disabled { opacity: .48; cursor: default; }
+    :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+    .shell { width: min(1480px, calc(100% - 56px)); margin: 0 auto; padding: 22px 0 20px; }
+    .mast { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 18px; }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .mark {
+      position: relative; width: 48px; height: 48px; flex: 0 0 48px;
+      border: 2px solid #816a4c; background: var(--inset);
+      box-shadow: inset 0 0 0 2px var(--raised);
+    }
+    .mark::before {
+      content: ""; position: absolute; left: 7px; top: 18px; width: 30px; height: 18px;
+      background: var(--gold);
+      clip-path: polygon(0 34%, 20% 34%, 20% 0, 60% 0, 60% 17%, 74% 17%, 74% 34%, 100% 34%, 100% 55%, 87% 55%, 87% 74%, 75% 74%, 75% 85%, 26% 85%, 26% 73%, 12% 73%, 12% 55%, 0 55%);
+    }
+    .eyebrow, .label, .stamp, .readout, .transport, .legend, .view-control, dt, .event-list, .results table {
+      font-family: var(--mono);
+    }
+    .eyebrow, .label { color: var(--dim); font-size: 11px; }
+    .eyebrow { color: var(--gold); }
+    h1 { font: 700 clamp(25px, 3vw, 38px)/1.05 Georgia, serif; }
+    .stamp {
+      flex-shrink: 0; padding: 6px 0;
+      color: var(--dim); font-size: 10px;
+    }
+    .setup-panel {
+      display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: end; gap: 12px 19px;
+      border: 1px solid var(--line); border-top: 2px solid #8c6e49; padding: 11px 13px;
+      margin-bottom: 14px; background: var(--deck);
+    }
+    .setup-title { align-self: center; min-width: 96px; }
+    .setup-title h2, .section-head h2, .inspector h2 { font: 700 14px var(--mono); }
+    .tools { display: flex; align-items: end; flex-wrap: wrap; gap: 7px; }
+    .tools label { display: grid; gap: 4px; min-width: 0; color: var(--dim); font: 11px var(--mono); }
+    .tools select { max-width: 100%; }
+    .tools input { width: 74px; }
+    .tools #seed { width: 92px; }
+    .tools #load {
+      background: var(--raised); border-color: #697b67; color: var(--text); font: 700 12px var(--mono);
+    }
+    .tools #load:hover:not(:disabled) { background: var(--inset); }
+    .roster { grid-column: 1/-1; border-top: 1px solid var(--line); padding-top: 7px; }
+    .roster summary { padding: 4px 0; cursor: pointer; width: max-content; color: var(--mint); font: 12px var(--mono); }
+    .roster-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 8px; margin-top: 8px; }
+    .roster-grid label { display: grid; min-width: 0; gap: 3px; color: var(--dim); font: 11px var(--mono); }
+    .roster-grid select { width: 100%; min-width: 0; font: 12px system-ui, sans-serif; }
+    .columns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 316px); gap: 15px; align-items: start; }
+    .stage, .inspector { background: var(--deck); border: 1px solid var(--line); min-width: 0; }
+    .inspector {
+      color-scheme: light;
+      --text: #2d211c;
+      --dim: #5d4b3b;
+      --mint: #315748;
+      --gold: #6b332b;
+      --line: #ab966d;
+      --inset: #f3e7ca;
+      background: var(--paper);
+      color: var(--text);
+    }
+    .section-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+      padding: 8px 12px; border-bottom: 1px solid var(--line); background: var(--raised);
+    }
+    .inspector .section-head { background: var(--oxblood); color: #faead2; }
+    .view-control { display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: 10px; color: var(--dim); }
+    .view-control label { display: flex; align-items: center; gap: 5px; min-height: 24px; cursor: pointer; }
+    .view-control input { margin: 0; width: 15px; height: 15px; accent-color: var(--gold); }
+    .readout {
+      display: flex; justify-content: space-between; align-items: center; gap: 5px 14px; flex-wrap: wrap;
+      font-size: 11px; padding: 8px 12px; background: var(--inset); border-bottom: 1px solid var(--line);
+    }
+    #phase { color: var(--text); }
+    .counts { display: flex; flex-wrap: wrap; gap: 4px 12px; color: var(--dim); }
+    .counts span { white-space: nowrap; }
+    .counts b { color: var(--text); }
+    .counts .safe b { color: var(--mint); }
+    .clock { color: var(--gold); font-weight: 700; }
+    .clock.urgent { color: #ffad9b; }
+    .viewport { position: relative; background: #0b2735; }
+    .viewport canvas { display: block; width: 100%; height: auto; image-rendering: pixelated; cursor: crosshair; }
+    .legend {
+      display: flex; gap: 6px 12px; flex-wrap: wrap; padding: 8px 12px; border-top: 1px solid var(--line);
+      color: var(--dim); background: var(--inset); font-size: 10px;
+    }
+    .legend i { display: inline-block; margin-right: 4px; font-style: normal; color: var(--gold); }
+    .legend span:last-child i { color: var(--mint); }
+    .transport {
+      display: grid; grid-template-columns: auto minmax(100px, 1fr) auto; align-items: center; gap: 9px;
+      padding: 8px 12px; border-bottom: 1px solid var(--line); font-size: 11px;
+    }
+    .transport .keys { display: flex; gap: 5px; }
+    .transport button { padding: 6px 8px; }
+    #play {
+      min-width: 65px; background: var(--gold); color: #1b1720; border-color: #fae2a7; font-weight: 800;
+      box-shadow: inset 0 -3px 0 #b58a56;
+    }
+    #play:hover:not(:disabled) { background: #ffe3ab; }
+    .transport label { display: flex; align-items: center; gap: 7px; min-width: 0; color: var(--dim); }
+    input[type="range"] { width: 100%; min-width: 0; min-height: 32px; accent-color: var(--gold); }
+    #tick { white-space: nowrap; }
+    .speed { padding: 5px 6px; }
+    .inspector label.label { display: block; margin-bottom: 4px; }
+    .details { padding: 12px; }
+    #passenger { width: 100%; }
+    .identity { margin: 10px 0 3px; }
+    .identity h3 { font: 700 23px/1.1 Georgia, serif; }
+    #profile { margin-top: 3px; color: var(--mint); text-transform: capitalize; font-size: 12px; }
+    .decision {
+      display: grid; gap: 3px; border-left: 3px solid var(--gold);
+      padding: 8px 12px; margin-top: 12px; background: var(--paper-dark);
+    }
+    #action { color: var(--gold); font: 800 14px var(--mono); }
+    #resolution { color: var(--text); font-size: 12px; }
+    dl { margin: 10px 0 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 5px 8px; font-size: 12px; }
+    dt { color: var(--dim); font-size: 11px; }
+    dd { margin: 0; text-align: right; overflow-wrap: anywhere; }
+    #choices { display: grid; gap: 2px; margin-top: 7px; }
+    .choice, .meters label {
+      display: grid; grid-template-columns: 64px 1fr 36px; gap: 5px; align-items: center;
+      font: 10px var(--mono); color: var(--dim);
+    }
+    .choice span:last-child, .meters label span { text-align: right; }
+    .meters { display: grid; gap: 4px; margin-top: 9px; }
+    meter { width: 100%; height: 11px; accent-color: var(--mint); }
+    meter::-webkit-meter-bar { background: #c9b995; border: 0; border-radius: 0; }
+    meter::-webkit-meter-optimum-value { background: var(--mint); }
+    .choice meter::-webkit-meter-optimum-value { background: var(--gold); }
+    .events, .results { padding: 9px 12px; border-top: 1px solid var(--line); }
+    .events h2, .results h2 { margin-bottom: 6px; color: var(--dim); font-size: 11px; }
+    .event-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; font-size: 10px; overflow-wrap: anywhere; }
+    .event-list time { color: var(--gold); margin-right: 6px; }
+    .results table { width: 100%; border-collapse: collapse; font-size: 10px; }
+    .results th, .results td { text-align: left; padding: 3px 0; font-weight: 400; }
+    .results thead { color: var(--dim); }
+    .results tr > :last-child { text-align: right; white-space: nowrap; }
+    .results tbody tr + tr { border-top: 1px solid #c8b590; }
+    .foot { margin-top: 12px; color: var(--dim); font: 11px var(--mono); }
+    #notice:not(:empty) { color: #ffb7a5; margin: 8px 0 12px; padding: 8px 12px; border: 1px solid #885b54; }
+    @media (max-width: 1000px) {
+      .shell { width: calc(100% - 30px); }
+      .columns { grid-template-columns: minmax(0, 1fr) minmax(225px, 265px); gap: 10px; }
+    }
+    @media (max-width: 720px) {
+      .shell { width: calc(100% - 22px); padding-top: 12px; }
+      .columns, .setup-panel { grid-template-columns: 1fr; }
+      .setup-panel { gap: 8px; }
+      .transport { grid-template-columns: minmax(0, 1fr) auto; }
+      .transport label { grid-row: 2; grid-column: 1/-1; }
+      .speed { grid-column: 2; grid-row: 1; }
+      .view-control { gap: 2px 8px; }
+      .mark { width: 42px; height: 42px; flex-basis: 42px; }
+      .mark::before { left: 4px; top: 14px; }
+    }
+    @media (max-width: 390px) {
+      .brand { gap: 7px; }
+      .mast { gap: 6px; }
+      .stamp { padding: 4px; letter-spacing: 0; }
+    }
   </style>
   <script src="/assets/pixel-scene.js" defer></script>
 </head>
 <body>
   <main class="shell">
     <header class="mast">
-      <div class="brand"><div class="mark" aria-hidden="true">≈</div><div><p class="eyebrow">Evacuation simulator</p><h1>Night Crossing</h1><p>Watch the boat deck clear, one decision at a time.</p></div></div>
+      <div class="brand">
+        <div class="mark" aria-hidden="true"></div>
+        <div><p class="eyebrow">Evacuation simulator</p><h1>Night Crossing</h1></div>
+      </div>
+      <span class="stamp" id="policy">LOCAL POLICY</span>
+    </header>
+
+    <section class="setup-panel" aria-labelledby="setup-title">
+      <div class="setup-title"><h2 id="setup-title">Set up the run</h2></div>
       <form class="tools" id="setup">
         <label>Mode<select id="run-mode"><option value="live">Live simulation</option><option value="recorded">Recorded run</option></select></label>
         <label data-recorded hidden>Scenario<select id="scenario"><option value="baseline_abstract">Night evacuation</option><option value="limited_lifeboats">Limited lifeboat seats</option><option value="delayed_boarding">Delayed boarding (tick 14)</option></select></label>
         <label data-recorded hidden>Policy<select id="policy-mode"><option value="local">Local policy</option><option value="jev_mock">Jev mock (Elena, cap 6)</option></select></label>
         <label data-live>Scenario<select id="live-scenario"><option value="baseline_abstract">Night evacuation</option><option value="delayed_boarding">Delayed boarding</option><option value="baseline_no_confrontation">No confrontation</option></select></label>
-        <label data-live>Passengers<input id="population" class="compact" type="number" min="2" max="16" value="8" required></label>
-        <label data-live>Lifeboat seats<input id="seats" class="compact" type="number" min="1" max="7" value="4" required></label>
-        <label data-live>Sink after (s)<input id="deadline" class="compact" type="number" min="6" max="100" value="35" required></label>
-        <label>Seed<input id="seed" type="number" min="0" step="1" value="42" required></label><button id="load" type="submit">New run</button>
+        <label data-live>Passengers<input id="population" type="number" min="2" max="16" value="8" required></label>
+        <label data-live>Seats<input id="seats" type="number" min="1" max="7" value="4" required></label>
+        <label data-live>Sink after (s)<input id="deadline" type="number" min="6" max="100" value="35" required></label>
+        <label>Seed<input id="seed" type="number" min="0" step="1" value="42" required></label>
+        <button id="load" type="submit">New run</button>
       </form>
-    </header>
-    <details class="roster" data-live><summary>Passenger personalities</summary><div class="roster-grid" id="roster"></div></details>
+      <details class="roster" data-live><summary>Passenger personalities</summary><div class="roster-grid" id="roster"></div></details>
+    </section>
+    <p id="notice" role="alert"></p>
+
     <div class="columns">
-      <section class="stage" aria-label="Evacuation scene">
-        <div class="readout"><strong id="phase">Preparing the deck</strong><div class="counts"><span class="clock" id="countdown" hidden></span><span><b id="active-count">–</b> active</span><span class="safe"><b id="safe-count">–</b> safe</span><span><b id="seat-count">–</b> seats left</span></div></div>
-        <div class="viewport"><canvas id="deck" width="480" height="270" tabindex="0" aria-label="Pixel-art ship deck. Use the passenger selector to inspect a character."></canvas><span class="vis-label">BOAT DECK / OVERHEAD</span><div class="legend" aria-hidden="true"><span><i></i>Selected passenger</span><span><i></i>Rescued</span></div></div>
-        <div class="transport"><div><button id="play" type="button" disabled>Play</button><button id="step" type="button" disabled>Step</button><button id="restart" type="button" disabled>Reset</button></div><label><input id="timeline" type="range" min="0" max="0" value="0" disabled aria-label="Replay tick"><output id="tick">0 / 0</output></label><select class="speed" id="speed" aria-label="Playback speed"><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select></div>
+      <section class="stage" aria-labelledby="deck-title">
+        <header class="section-head">
+          <h2 id="deck-title">Boat deck</h2>
+          <div class="view-control">
+            <label><input id="name-tags" type="checkbox" checked> Name tags</label>
+            <label><input id="action-markers" type="checkbox" checked> Action markers</label>
+          </div>
+        </header>
+        <div class="readout">
+          <strong id="phase">Preparing the deck</strong>
+          <div class="counts">
+            <span class="clock" id="countdown" hidden></span><span><b id="active-count">&ndash;</b> active</span>
+            <span class="safe"><b id="safe-count">&ndash;</b> safe</span><span><b id="seat-count">&ndash;</b> seats left</span>
+          </div>
+        </div>
+        <div class="transport">
+          <div class="keys"><button id="play" type="button" disabled>Play</button><button id="step" type="button" disabled>Step</button><button id="restart" type="button" disabled>Reset</button></div>
+          <label><input id="timeline" type="range" min="0" max="0" value="0" disabled aria-label="Replay tick"><output id="tick">0 / 0</output></label>
+          <select class="speed" id="speed" aria-label="Playback speed"><option value="1">1&times;</option><option value="2">2&times;</option><option value="4">4&times;</option></select>
+        </div>
+        <div class="viewport"><canvas id="deck" width="480" height="270" aria-label="Pixel art ship deck. Use the passenger selector to inspect a character."></canvas></div>
+        <div class="legend" aria-label="Passenger marker key">
+          <span><i aria-hidden="true">&#8594;</i> Move</span>
+          <span><i aria-hidden="true">&raquo;</i> Follow</span>
+          <span><i aria-hidden="true">&#9829;</i> Reunite</span>
+          <span><i aria-hidden="true">+</i> Help</span>
+          <span><i aria-hidden="true">&#8987;&#65038;</i> Wait</span>
+          <span><i aria-hidden="true">&#8801;</i> Queue</span>
+          <span><i aria-hidden="true">&#8593;</i> Board</span>
+          <span><i aria-hidden="true">!</i> Confront</span>
+          <span><i aria-hidden="true">&#10003;</i> Safe</span>
+        </div>
       </section>
-      <aside class="inspector" aria-label="Passenger inspector">
-        <header><h2>Passenger inspector</h2><span id="policy">LOCAL POLICY</span></header>
-        <div class="details"><select id="passenger" aria-label="Select passenger" disabled><option>Loading passengers</option></select><h3 id="name">Passenger</h3>
-          <dl><dt>Profile</dt><dd id="profile">–</dd><dt>Area</dt><dd id="area">–</dd><dt>Status</dt><dd id="status">–</dd><dt>Source</dt><dd id="source">–</dd><dt>Last action</dt><dd id="action">–</dd><dt>Resolution</dt><dd id="resolution">–</dd></dl>
-          <p id="choices"></p>
-          <div class="meters"><label>Stress<meter id="stress-meter" min="0" max="1" value="0"></meter><span id="stress">0.00</span></label><label>Exposure<meter id="hazard-meter" min="0" max="1.5" value="0"></meter><span id="hazard">0.00</span></label></div>
+
+      <aside class="inspector" aria-labelledby="inspector-title">
+        <header class="section-head"><h2 id="inspector-title">Passenger inspector</h2></header>
+        <div class="details">
+          <label class="label" for="passenger">Select passenger</label>
+          <select id="passenger" disabled><option>Loading passengers</option></select>
+          <div class="identity"><h3 id="name">Passenger</h3><p id="profile">&ndash;</p></div>
+          <div class="decision"><span class="label" id="decision-label">Latest decision</span><strong id="action">&ndash;</strong><p id="resolution">&ndash;</p></div>
+          <div id="choices" aria-label="Most likely actions"></div>
+          <div class="meters">
+            <label>Stress<meter id="stress-meter" min="0" max="1" value="0"></meter><span id="stress">0.00</span></label>
+            <label>Exposure<meter id="hazard-meter" min="0" max="1.5" value="0"></meter><span id="hazard">0.00</span></label>
+          </div>
+          <dl><dt>Area</dt><dd id="area">&ndash;</dd><dt>Status</dt><dd id="status">&ndash;</dd><dt>Source</dt><dd id="source">&ndash;</dd></dl>
           <dl id="decision-cues" hidden><dt>Decision threat</dt><dd id="cue-threat"></dd><dt>Decision uncertainty</dt><dd id="cue-ambiguity"></dd><dt>Deadline pressure</dt><dd id="pressure"></dd></dl>
         </div>
-        <div class="events"><h2>Recent events</h2><ol id="events"><li>Waiting for the run.</li></ol></div>
+        <div class="events"><h2>Deck log</h2><ol class="event-list" id="events"><li>Waiting for the run.</li></ol></div>
         <div class="results" id="results" hidden><h2>Survival by personality</h2><table><thead><tr><th scope="col">Personality</th><th scope="col">Safe / assigned</th></tr></thead><tbody id="personality-results"></tbody></table></div>
       </aside>
     </div>
-    <p id="notice" role="alert"></p>
-    <footer class="foot"><span>Fictional evacuation · 1 tick = 1 simulation second</span></footer>
+    <footer class="foot">Fictional evacuation &middot; 1 tick = 1 simulation second</footer>
   </main>
 </body>
 </html>
