@@ -1,8 +1,8 @@
 # Night Crossing
 
-![Looping Night Crossing walkthrough showing the live dashboard, scenario selection, passenger inspector, and evacuation outcomes](docs/media/night-crossing-walkthrough.gif)
+![Looping Night Crossing walkthrough showing the redesigned pixel deck interface, passenger name tags, action markers, and manifest inspector](docs/media/night-crossing-interface-walkthrough.gif)
 
-The demo switches from a standard evacuation to delayed boarding with fewer seats. [Open the full resolution MP4](https://github.com/maahin-1/night-crossing/raw/refs/heads/main/docs/media/night-crossing-walkthrough.mp4).
+The demo shows a live evacuation on the redesigned pixel deck with passenger name tags, action markers, and the manifest inspector, then switches to a no-confrontation scenario. [Open the full resolution MP4](https://github.com/maahin-1/night-crossing/raw/refs/heads/main/docs/media/night-crossing-interface-walkthrough.mp4).
 
 Night Crossing is a Titanic inspired pixel art evacuation simulator. Ten fictional personality types compete for scarce lifeboat seats. You choose the passenger roster and evacuation rules, watch decisions unfold in the browser, then rewind to see who boarded and why.
 
